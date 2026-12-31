@@ -1,0 +1,1034 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="emerald">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Seerah Journey — Life of Prophet Muhammad ﷺ</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;600;700&family=Noto+Naskh+Arabic:wght@400;500;600;700&family=Vazirmatn:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --font-scale: 1;
+      --bg-page: #faf7f1;
+      --bg-card: #ffffff;
+      --bg-soft: #e6f2ed;
+      --accent-dark: #063f2e;
+      --accent-mid: #0b5340;
+      --accent-gold: #c59d43;
+      --accent-gold-light: #e8d08d;
+      --text-main: #1d2723;
+      --text-muted: #4e5d56;
+      --border-color: rgba(197, 157, 67, 0.35);
+    }
+    [data-theme="gold"] {
+      --bg-page: #fcf8ee; --bg-card: #ffffff; --bg-soft: #f6ebd1;
+      --accent-dark: #6b4e16; --accent-mid: #8c661c; --accent-gold: #d4af37; --accent-gold-light: #f3e0a2;
+      --text-main: #2a2110; --text-muted: #665536; --border-color: rgba(212, 175, 55, 0.45);
+    }
+    [data-theme="silver"] {
+      --bg-page: #f5f7fa; --bg-card: #ffffff; --bg-soft: #e6ebf1;
+      --accent-dark: #334155; --accent-mid: #475569; --accent-gold: #94a3b8; --accent-gold-light: #cbd5e1;
+      --text-main: #0f172a; --text-muted: #475569; --border-color: rgba(148, 163, 184, 0.45);
+    }
+    [data-theme="pink"] {
+      --bg-page: #fdf4f7; --bg-card: #ffffff; --bg-soft: #fce7f3;
+      --accent-dark: #831843; --accent-mid: #be185d; --accent-gold: #db2777; --accent-gold-light: #f9a8d4;
+      --text-main: #311020; --text-muted: #6b3b52; --border-color: rgba(219, 39, 119, 0.3);
+    }
+    [data-theme="purple"] {
+      --bg-page: #f7f4fc; --bg-card: #ffffff; --bg-soft: #ede9fe;
+      --accent-dark: #4c1d95; --accent-mid: #6d28d9; --accent-gold: #a855f7; --accent-gold-light: #d8b4fe;
+      --text-main: #1e1338; --text-muted: #5a4b7a; --border-color: rgba(168, 85, 247, 0.3);
+    }
+    [data-theme="blue"] {
+      --bg-page: #f2f7fc; --bg-card: #ffffff; --bg-soft: #dbeafe;
+      --accent-dark: #1e3a8a; --accent-mid: #1d4ed8; --accent-gold: #c59d43; --accent-gold-light: #93c5fd;
+      --text-main: #0f1e3a; --text-muted: #475d85; --border-color: rgba(30, 58, 138, 0.25);
+    }
+    [data-theme="black"] {
+      --bg-page: #0b0f0e; --bg-card: #151c19; --bg-soft: #1f2b26;
+      --accent-dark: #07261d; --accent-mid: #0f3f31; --accent-gold: #d4af37; --accent-gold-light: #f0d788;
+      --text-main: #f3f6f4; --text-muted: #a6b5ae; --border-color: rgba(212, 175, 55, 0.35);
+    }
+    [data-theme="white"] {
+      --bg-page: #ffffff; --bg-card: #fafbfc; --bg-soft: #f1f5f9;
+      --accent-dark: #18181b; --accent-mid: #3f3f46; --accent-gold: #b48a2d; --accent-gold-light: #e5d29f;
+      --text-main: #18181b; --text-muted: #52525b; --border-color: rgba(24, 24, 27, 0.14);
+    }
+
+    html { scroll-behavior: smooth; }
+    body {
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      font-family: 'Inter', 'Noto Naskh Arabic', sans-serif;
+      font-size: calc(15.5px * var(--font-scale));
+      transition: background-color .25s ease, color .25s ease;
+    }
+    html[dir="rtl"] body { font-family: 'Vazirmatn', 'Noto Naskh Arabic', 'Amiri', sans-serif; line-height: 1.8; }
+    .font-serif { font-family: 'Amiri', 'Noto Naskh Arabic', serif; }
+    .theme-card {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-color);
+      box-shadow: 0 8px 24px -14px rgba(0,0,0,0.18);
+    }
+    .theme-soft { background-color: var(--bg-soft); }
+    .theme-accent-bg { background-color: var(--accent-dark); color: #fff; }
+    .theme-accent-text { color: var(--accent-dark); }
+    [data-theme="black"] .theme-accent-text { color: var(--accent-gold-light); }
+    .theme-gold-text { color: var(--accent-gold); }
+    .theme-muted { color: var(--text-muted); }
+    .theme-border { border-color: var(--border-color); }
+    .islamic-pattern {
+      background-color: var(--accent-dark);
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%23e8d08d' stroke-opacity='0.18' stroke-width='1'%3E%3Cpath d='M32 4 L40 24 L60 32 L40 40 L32 60 L24 40 L4 32 L24 24 Z'/%3E%3Crect x='18' y='18' width='28' height='28' transform='rotate(45 32 32)'/%3E%3Ccircle cx='32' cy='32' r='6'/%3E%3C/g%3E%3C/svg%3E");
+    }
+    .nav-pill.active {
+      background-color: var(--accent-dark);
+      color: var(--accent-gold-light);
+      border-color: var(--accent-gold);
+    }
+    .word-highlight {
+      background-color: var(--accent-gold-light);
+      color: #111;
+      border-radius: 4px;
+      padding: 0 2px;
+    }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    .fade-in { animation: fadeIn 0.25s ease-out; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(5px);} to { opacity: 1; transform: translateY(0);} }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- Header -->
+  <header class="sticky top-0 z-40 border-b theme-border backdrop-blur" style="background-color: color-mix(in srgb, var(--bg-page) 92%, transparent);">
+    <div class="max-w-7xl mx-auto px-3 sm:px-6 h-16 flex items-center justify-between gap-2">
+      <!-- Brand -->
+      <button id="brandBtn" class="flex items-center gap-2 text-start focus:outline-none">
+        <div class="w-9 h-9 rounded-full islamic-pattern border border-[var(--accent-gold)] flex items-center justify-center shrink-0">
+          <svg class="w-4 h-4 text-[var(--accent-gold-light)]" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.39 5.61L20 10l-5.61 2.39L12 18l-2.39-5.61L4 10l5.61-2.39L12 2z"/></svg>
+        </div>
+        <div class="leading-tight hidden sm:block">
+          <div id="brandTitle" class="font-serif font-bold text-lg theme-accent-text">Seerah Journey</div>
+          <div id="brandSubtitle" class="text-[11px] theme-muted">Life of Prophet Muhammad ﷺ</div>
+        </div>
+      </button>
+
+      <!-- Global Actions -->
+      <div class="flex items-center gap-1.5 sm:gap-2">
+        <button id="openSearchBtn" class="flex items-center gap-1.5 px-2.5 py-1.5 rounded-full theme-card text-xs font-semibold">
+          <span>🔍</span><span id="searchBtnLabel" class="hidden md:inline">Search</span>
+        </button>
+
+        <button id="dayNightBtn" class="px-2.5 py-1.5 rounded-full theme-card text-xs font-semibold" title="Toggle Day/Night">🌙</button>
+
+        <button id="openBookmarksBtn" class="relative px-2.5 py-1.5 rounded-full theme-card text-xs font-semibold" title="Bookmarks">
+          <span>🔖</span>
+          <span id="bookmarkCountBadge" class="hidden absolute -top-1 -end-1 min-w-[16px] h-[16px] px-1 rounded-full bg-[var(--accent-gold)] text-white text-[10px] font-bold flex items-center justify-center">0</span>
+        </button>
+
+        <button id="profileHeaderBtn" class="flex items-center gap-1.5 px-2 py-1 rounded-full theme-card text-xs font-semibold">
+          <span id="headerAvatar" class="text-base leading-none">🌙</span>
+          <span id="headerUserName" class="hidden sm:inline max-w-[80px] truncate">Traveler</span>
+        </button>
+
+        <!-- Language Switcher -->
+        <div class="flex items-center rounded-full theme-card p-0.5 text-[11px] font-bold">
+          <button data-lang="en" class="lang-btn px-2 py-1 rounded-full transition">EN</button>
+          <button data-lang="ar" class="lang-btn px-2 py-1 rounded-full transition">عربي</button>
+          <button data-lang="ku" class="lang-btn px-2 py-1 rounded-full transition">کوردی</button>
+        </div>
+
+        <button id="mobileMenuBtn" class="lg:hidden p-2 rounded-full theme-accent-bg text-xs">☰</button>
+      </div>
+    </div>
+
+    <!-- Desktop Nav -->
+    <nav class="hidden lg:block border-t theme-border" style="background-color: var(--bg-card);">
+      <div id="navLinksContainer" class="max-w-7xl mx-auto px-4 py-2 flex items-center gap-1.5 overflow-x-auto no-scrollbar"></div>
+    </nav>
+
+    <!-- Mobile Nav Drawer -->
+    <div id="mobileNavDrawer" class="hidden lg:hidden border-t theme-border p-3 shadow-lg" style="background-color: var(--bg-card);">
+      <div id="mobileNavLinks" class="grid grid-cols-2 sm:grid-cols-3 gap-2"></div>
+    </div>
+  </header>
+
+  <!-- Main View -->
+  <main id="appMain" class="flex-1 max-w-7xl w-full mx-auto px-3 sm:px-6 py-5 sm:py-7 fade-in"></main>
+
+  <!-- Advanced Audio Player Sticky Bar -->
+  <div id="audioBar" class="hidden fixed bottom-3 start-1/2 -translate-x-1/2 z-50 w-[95%] max-w-2xl islamic-pattern text-white border border-[var(--accent-gold)] rounded-2xl shadow-2xl px-4 py-3">
+    <div class="flex flex-wrap items-center justify-between gap-2">
+      <div class="min-w-0 flex-1">
+        <div class="text-[10px] uppercase tracking-wider text-[var(--accent-gold-light)] font-bold" id="audioStatusLabel">Audio Narration</div>
+        <div id="audioTitle" class="text-sm font-semibold truncate"></div>
+        <div id="audioCurrentSentence" class="text-[11px] text-white/80 truncate mt-0.5"></div>
+      </div>
+      <div class="flex items-center gap-1.5 flex-wrap">
+        <button id="audioReplaySentenceBtn" class="px-2.5 py-1 rounded-full bg-white/15 hover:bg-white/25 text-xs font-semibold" title="Replay sentence">↺ Sent</button>
+        <button id="audioPauseBtn" class="px-3 py-1 rounded-full bg-[var(--accent-gold)] text-[#111] text-xs font-bold">Pause</button>
+        <button id="audioReplayAllBtn" class="px-2.5 py-1 rounded-full bg-white/15 hover:bg-white/25 text-xs font-semibold" title="Replay all">⟳</button>
+        <button id="audioStopBtn" class="px-2.5 py-1 rounded-full bg-white/15 hover:bg-white/25 text-xs font-semibold">Stop</button>
+      </div>
+    </div>
+    <div class="mt-2 flex flex-wrap items-center gap-3 text-[11px] text-white/90">
+      <label class="flex items-center gap-1">Speed:
+        <select id="audioSpeedSelect" class="bg-black/30 border border-white/25 rounded px-1.5 py-0.5 text-white">
+          <option value="0.75">0.75x</option>
+          <option value="1" selected>1x</option>
+          <option value="1.25">1.25x</option>
+          <option value="1.5">1.5x</option>
+        </select>
+      </label>
+      <label class="flex items-center gap-1">Vol:
+        <input id="audioVolumeRange" type="range" min="0" max="1" step="0.1" value="1" class="w-20 accent-[#d4af37]" />
+      </label>
+      <span id="audioVoiceBadge" class="opacity-80 truncate max-w-[180px]"></span>
+    </div>
+  </div>
+
+  <!-- Search Modal -->
+  <div id="searchModal" class="hidden fixed inset-0 z-50 bg-black/55 backdrop-blur-sm flex items-start justify-center p-4 pt-14">
+    <div class="theme-card w-full max-w-2xl rounded-2xl overflow-hidden">
+      <div class="p-3.5 border-b theme-border flex items-center gap-2.5">
+        <span>🔍</span>
+        <input id="searchInput" type="text" class="flex-1 bg-transparent focus:outline-none text-sm sm:text-base" placeholder="Search topics, hadith, stories, companions, events..." />
+        <button id="closeSearchBtn" class="px-3 py-1 rounded-full theme-soft text-xs font-bold theme-accent-text">Esc</button>
+      </div>
+      <div id="searchResults" class="max-h-[62vh] overflow-y-auto p-4 space-y-3"></div>
+    </div>
+  </div>
+
+  <!-- Bookmarks Modal -->
+  <div id="bookmarksModal" class="hidden fixed inset-0 z-50 bg-black/55 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="theme-card w-full max-w-xl rounded-2xl overflow-hidden max-h-[80vh] flex flex-col">
+      <div class="p-4 islamic-pattern text-white flex items-center justify-between">
+        <h3 id="bookmarksModalTitle" class="font-serif font-bold text-lg">Favorites & Bookmarks</h3>
+        <button id="closeBookmarksBtn" class="px-3 py-1 rounded-full bg-white/15 text-xs font-semibold">Close</button>
+      </div>
+      <div id="bookmarksList" class="p-4 overflow-y-auto space-y-2.5"></div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div id="toast" class="hidden fixed top-20 end-4 z-50 max-w-sm islamic-pattern text-white border border-[var(--accent-gold)] rounded-xl px-4 py-3 shadow-xl text-sm font-medium"></div>
+
+  <!-- Footer -->
+  <footer class="mt-10 islamic-pattern text-white/90 border-t-2 border-[var(--accent-gold)]">
+    <div class="max-w-7xl mx-auto px-4 py-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-center sm:text-start text-xs">
+      <div>
+        <div id="footerBrand" class="font-serif text-base font-bold text-[var(--accent-gold-light)]">Seerah Journey</div>
+        <p id="footerNote" class="opacity-80 mt-0.5">Grounded in authentic Seerah sources and verified Hadith collections (Sahih al-Bukhari, Sahih Muslim, Sunan at-Tirmidhi).</p>
+      </div>
+      <div class="font-serif text-sm text-[var(--accent-gold-light)]">صَلَّى ٱللَّٰهُ عَلَيْهِ وَسَلَّمَ</div>
+    </div>
+  </footer>
+
+  <script>
+    // =========================================================================
+    // STORAGE & STATE
+    // =========================================================================
+    const STORAGE_KEY = 'seerah_journey_pro_v2';
+    const AVATARS = ['🌙','🕌','⭐','🌿','📖','🕊️','💎','✨','🧭','🌅','🪔','🌴','👑','🎓','🤍','🌺'];
+    const THEMES = [
+      { id: 'emerald', name: { en: 'Emerald', ar: 'زمردي', ku: 'زموڕوت' }, swatch: '#063f2e' },
+      { id: 'gold', name: { en: 'Gold', ar: 'ذهبي', ku: 'زێڕین' }, swatch: '#b8860b' },
+      { id: 'silver', name: { en: 'Silver', ar: 'فضي', ku: 'زیوی' }, swatch: '#64748b' },
+      { id: 'blue', name: { en: 'Blue', ar: 'أزرق', ku: 'شین' }, swatch: '#1e3a8a' },
+      { id: 'purple', name: { en: 'Purple', ar: 'بنفسجي', ku: 'مۆر' }, swatch: '#6d28d9' },
+      { id: 'pink', name: { en: 'Pink', ar: 'وردي', ku: 'پەمەیی' }, swatch: '#be185d' },
+      { id: 'black', name: { en: 'Night Black', ar: 'ليلي داكن', ku: 'ڕەشی شەو' }, swatch: '#111827' },
+      { id: 'white', name: { en: 'Pure White', ar: 'أبيض نقي', ku: 'سپی' }, swatch: '#e5e7eb' }
+    ];
+
+    function defaultState() {
+      return {
+        lang: 'en',
+        theme: 'emerald',
+        fontLarge: false,
+        profile: { name: 'Traveler', avatar: '🌙', bio: '' },
+        audio: { voiceGender: 'female', voiceName: '', speed: 1, volume: 1 },
+        notificationsEnabled: false,
+        bookmarks: [],
+        completedLessons: [],
+        completedStories: [],
+        dailySunnah: [],
+        notes: [],
+        quizHistory: [],
+        quizBestScore: 0,
+        hadithIndex: 0
+      };
+    }
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) return { ...defaultState(), ...JSON.parse(raw) };
+      } catch (e) {}
+      return defaultState();
+    }
+    function saveState() {
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) {}
+    }
+
+    const state = loadState();
+    let currentView = 'home';
+    let hadithFilter = 'all';
+    let quizFilter = 'all';
+    let quizSession = { active: false, list: [], index: 0, score: 0, answered: false, selected: null };
+    let audioCtx = { active: false, paused: false, title: '', sentences: [], idx: 0, fullText: '' };
+
+    // =========================================================================
+    // UI TRANSLATIONS
+    // =========================================================================
+    const UI = {
+      en: {
+        brand: 'Seerah Journey', subtitle: 'Life of Prophet Muhammad ﷺ',
+        search: 'Search', searchPlaceholder: 'Search lessons, hadith, stories, companions, events...',
+        bookmarks: 'Favorites & Bookmarks', noBookmarks: 'No saved items yet. Tap ★ on any lesson, story, or hadith.',
+        close: 'Close', all: 'All',
+        nav: {
+          home: 'Home', life: "Prophet's Life", events: 'Events', timeline: 'Timeline',
+          stories: 'Stories', values: 'Values', companions: 'Companions', library: 'Library',
+          hadith: 'Hadith Library', quiz: 'Quiz Center', kids: 'Kids Corner',
+          notes: 'Notes', wallpapers: 'Wallpapers', profile: 'Profile', settings: 'Settings'
+        },
+        heroBadge: 'In the name of Allah, the Most Gracious, the Most Merciful',
+        heroTitle: 'Walk Through the Blessed Life of Prophet Muhammad ﷺ',
+        heroSubtitle: 'Multilingual Seerah companion with personal profile, themes, voice narration, curated Hadith library, tiered quizzes, kids corner, and notes.',
+        startJourney: 'Start Learning', takeQuiz: 'Quiz Center',
+        listen: 'Listen', save: 'Save', saved: 'Saved', markDone: 'Mark Complete', done: 'Completed',
+        correct: 'Correct!', wrong: 'Not quite — explanation:', next: 'Next', finish: 'Finish',
+        noResults: 'No matching results found.'
+      },
+      ar: {
+        brand: 'رحلة السيرة', subtitle: 'حياة النبي محمد ﷺ',
+        search: 'بحث', searchPlaceholder: 'ابحث في الدروس، الأحاديث، القصص، الصحابة، الأحداث...',
+        bookmarks: 'المفضلة والمحفوظات', noBookmarks: 'لا توجد عناصر محفوظة بعد. اضغط على ★ لحفظ أي درس أو حديث.',
+        close: 'إغلاق', all: 'الكل',
+        nav: {
+          home: 'الرئيسية', life: 'حياة النبي', events: 'الأحداث', timeline: 'الخط الزمني',
+          stories: 'القصص', values: 'القيم والأخلاق', companions: 'الصحابة', library: 'المكتبة',
+          hadith: 'مكتبة الحديث', quiz: 'الاختبارات', kids: 'ركن الأطفال',
+          notes: 'ملاحظاتي', wallpapers: 'الخلفيات', profile: 'ملفي', settings: 'الإعدادات'
+        },
+        heroBadge: 'بسم الله الرحمن الرحيم',
+        heroTitle: 'تجوّل في السيرة المباركة للنبي محمد ﷺ',
+        heroSubtitle: 'رفيق السيرة متعدد اللغات مع ملف شخصي، وثيمات أنيقة، وقراءة صوتية، ومكتبة أحاديث، واختبارات متدرجة، وركن للأطفال، وملاحظات.',
+        startJourney: 'ابدأ التعلم', takeQuiz: 'مركز الاختبارات',
+        listen: 'استمع', save: 'حفظ', saved: 'محفوظ', markDone: 'إتمام', done: 'مكتمل',
+        correct: 'إجابة صحيحة!', wrong: 'إجابة غير دقيقة — الشرح:', next: 'التالي', finish: 'إنهاء',
+        noResults: 'لم يتم العثور على نتائج مطابقة.'
+      },
+      ku: {
+        brand: 'گەشتی سیرە', subtitle: 'ژیانی پێغەمبەر موحەممەد ﷺ',
+        search: 'گەڕان', searchPlaceholder: 'گەڕان لە وانەکان، فەرموودە، چیرۆک، هاوەڵان، ڕووداو...',
+        bookmarks: 'دڵخواز و پاشەکەوتکراوەکان', noBookmarks: 'هێشتا هیچ بابەتێک پاشەکەوت نەکراوە. کلیک لە ★ بکە.',
+        close: 'داخستن', all: 'هەمووی',
+        nav: {
+          home: 'سەرەکی', life: 'ژیانی پێغەمبەر', events: 'ڕووداوەکان', timeline: 'هێڵی کاتی',
+          stories: 'چیرۆکەکان', values: 'بەها و ئەخلاق', companions: 'هاوەڵان', library: 'کتێبخانە',
+          hadith: 'کتێبخانەی فەرموودە', quiz: 'تاقیکردنەوە', kids: 'گۆشەی منداڵان',
+          notes: 'تێبینییەکانم', wallpapers: 'وێنەی پاشبنەما', profile: 'پرۆفایل', settings: 'ڕێکخستن'
+        },
+        heroBadge: 'بە ناوی خوای بەخشندەی میهرەبان',
+        heroTitle: 'گەشت بکە لە ژیانی پیرۆزی پێغەمبەر موحەممەد ﷺ',
+        heroSubtitle: 'بەرنامەی سیرە بە کوردی (سۆرانی)، عەرەبی و ئینگلیزی لەگەڵ پرۆفایلی کەسی، ڕەنگە جوانەکان، دەنگ، کتێبخانەی فەرموودە و تاقیکردنەوە.',
+        startJourney: 'دەستپێکردن', takeQuiz: 'تاقیکردنەوە',
+        listen: 'گوێبگرە', save: 'پاشەکەوت', saved: 'پاشەکەوتکرا', markDone: 'تەواوم کرد', done: 'تەواوکراوە',
+        correct: 'ڕاستە!', wrong: 'هەڵەیە — ڕوونکردنەوە:', next: 'داهاتوو', finish: 'کۆتایی',
+        noResults: 'هیچ ئەنجامێک نەدۆزرایەوە.'
+      }
+    };
+    const t = k => (UI[state.lang] && UI[state.lang][k]) || UI.en[k] || k;
+
+    // =========================================================================
+    // DATA: LIFE, EVENTS, STORIES, VALUES, COMPANIONS, LIBRARY, HADITH, QUIZ, KIDS
+    // =========================================================================
+    const LIFE_CHAPTERS = [
+      { id: 'life-birth', period: { en: '570 CE', ar: '٥٧٠ م', ku: '٥٧٠ ز' }, title: { en: 'Birth & Early Blessings', ar: 'الولادة المباركة والنشأة', ku: 'لەدایکبوونی پیرۆز و منداڵی' }, body: { en: 'Prophet Muhammad ﷺ was born on Monday in Rabi’ al-Awwal in the Year of the Elephant (c. 570 CE) in Makkah. Raised briefly in the desert by Halimah as-Sa’diyyah, he learned eloquence and resilience. After the passing of his mother Aminah and grandfather Abdul-Muttalib, his uncle Abu Talib cared for him lovingly.', ar: 'وُلد النبي محمد ﷺ يوم الاثنين في ربيع الأول عام الفيل (نحو ٥٧٠ م) في مكة المكرمة. أمضى طفولته الأولى في البادية عند مرضعته حليمة السعدية فنشأ فصيح اللسان. وبعد وفاة أمه آمنة وجده عبد المطلب كفله عمه أبو طالب بكل محبة ورعاية.', ku: 'پێغەمبەر موحەممەد ﷺ لە ڕۆژی دووشەممەی ڕەبیعولئەووەڵ لە ساڵی فیل (نزیکەی ٥٧٠ ز) لە مەککە لەدایکبوو. سەرەتای منداڵی لەلای حەلیمەی سەعدییە لە بیابان بەسەربرد. دوای کۆچی دوایی دایکی و باپیری، مامی ئەبوتاڵیب بە خۆشەویستییەوە بەخێوی کرد.' } },
+      { id: 'life-youth', period: { en: '582–609 CE', ar: '٥٨٢–٦٠٩ م', ku: '٥٨٢–٦٠٩ ز' }, title: { en: 'Youth: Al-Sadiq Al-Amin', ar: 'الشباب: الصادق الأمين', ku: 'لاوێتی: ڕاستگۆ و دەستپاک' }, body: { en: 'Known across Makkah for truthfulness and integrity, he earned the title Al-Sadiq Al-Amin. He supported justice through Hilf al-Fudul and married Khadijah bint Khuwaylid (RA) at age 25.', ar: 'عُرف في مكة بالصدق والأمانة فلقّب بـ«الصادق الأمين». شارك في حلف الفضول لنصرة المظلومين، وتزوج السيدة خديجة بنت خويلد رضي الله عنها في الخامسة والعشرين.', ku: 'بەهۆی ڕاستگۆیی و دەستپاکییەوە نازناوی ئەلسادق ئەلئەمین ـی لێنرا. بەشداری لە پەیمانی حیلفولفووزوڵ کرد بۆ یارمەتی ستەملێکراوان و لە ٢٥ ساڵیدا هاوسەرگیری لەگەڵ خاتوو خەدیجە کرد.' } },
+      { id: 'life-revelation', period: { en: '610 CE', ar: '٦١٠ م', ku: '٦١٠ ز' }, title: { en: 'First Revelation at Cave Hira', ar: 'بدء الوحي في غار حراء', ku: 'یەکەم وەحی لە ئەشکەوتی حیرا' }, body: { en: 'At age 40, during Ramadan in Cave Hira, Angel Jibril revealed the first verses of Surah Al-Alaq: "Read in the name of your Lord who created." (Quran 96:1).', ar: 'في سن الأربعين وفي شهر رمضان بغار حراء، نزل جبريل عليه السلام بأولى آيات سورة العلق: «اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ».', ku: 'لە تەمەنی ٤٠ ساڵیدا لە مانگی ڕەمەزان لە ئەشکەوتی حیرا، فریشتە جیبریل یەکەم ئایەتەکانی سورەتی عەلەقی هێنا: «بخوێنە بە ناوی پەروەردگارتەوە».' } },
+      { id: 'life-madinah', period: { en: '622–630 CE', ar: '٦٢٢–٦٣٠ م', ku: '٦٢٢–٦٣٠ ز' }, title: { en: 'Building the Community in Madinah', ar: 'بناء المجتمع في المدينة', ku: 'بنیا دنانی کۆمەڵگە لە مەدینە' }, body: { en: 'After the Hijrah in 622 CE, the Prophet ﷺ built Al-Masjid an-Nabawi, united the Muhajirun and Ansar in brotherhood, and drafted the Constitution of Madinah.', ar: 'بعد الهجرة عام ٦٢٢ م بنى المسجد النبوي، وآخى بين المهاجرين والأنصار، وكتب صحيفة المدينة التي أرست العدل والتعايش.', ku: 'دوای کۆچ لە ٦٢٢ ز، مزگەوتی پێغەمبەری دروستکرد، برایەتی لە نێوان موهاجیرین و ئەنسار دامەزراند و بەڵگەنامەی مەدینەی نووسی.' } },
+      { id: 'life-final', period: { en: '632 CE', ar: '٦٣٢ م', ku: '٦٣٢ ز' }, title: { en: 'Farewell Pilgrimage & Final Years', ar: 'حجة الوداع والسنوات الأخيرة', ku: 'حەجی ماڵئاوایی و کۆتایی ژیان' }, body: { en: 'During the Farewell Sermon at Arafat, he affirmed universal human equality and justice. He passed away peacefully in Madinah at age 63, leaving the Quran and Sunnah.', ar: 'أكد في خطبة الوداع بعرفة المساواة الإنسانية والعدل. ثم توفي ﷺ في المدينة المنورة عن عمر ناهز ٦٣ عاماً تاركاً القرآن والسنة.', ku: 'لە وتاری ماڵئاوایی لە عەرەفە جەختی لە یەکسانی مرۆڤەکان کردەوە و لە تەمەنی ٦٣ ساڵیدا لە مەدینە کۆچی دوایی کرد.' } }
+    ];
+
+    const EVENTS = [
+      { year: '570 CE', title: { en: 'Year of the Elephant & Birth', ar: 'عام الفيل والمولد', ku: 'ساڵی فیل و لەدایکبوون' }, desc: { en: 'Birth of Prophet Muhammad ﷺ in Makkah.', ar: 'ولادة النبي ﷺ في مكة المكرمة.', ku: 'لەدایکبوونی پێغەمبەر ﷺ لە مەککە.' } },
+      { year: '595 CE', title: { en: 'Marriage to Khadijah (RA)', ar: 'الزواج من خديجة', ku: 'هاوسەرگیری لەگەڵ خەدیجە' }, desc: { en: 'A noble partnership of love and support.', ar: 'زواج مبارك قام على المودة والوفاء.', ku: 'هاوسەرگیرییەکی پیرۆز لەسەر خۆشەویستی و ڕێز.' } },
+      { year: '605 CE', title: { en: 'Rebuilding the Ka’bah', ar: 'وضع الحجر الأسود', ku: 'دانانی بەردە ڕەشەکە' }, desc: { en: 'Wise mediation uniting the tribes of Makkah.', ar: 'حلّ خلاف القبائل بحكمة وعدل.', ku: 'چارەسەرکردنی کێشەی هۆزەکان بە ژیری.' } },
+      { year: '610 CE', title: { en: 'First Revelation', ar: 'نزول الوحي', ku: 'یەکەم وەحی' }, desc: { en: 'First verses of the Quran revealed in Cave Hira.', ar: 'بداية نزول القرآن في غار حراء.', ku: 'دابەزینی یەکەم ئایەتەکانی قورئان.' } },
+      { year: '620 CE', title: { en: 'Al-Isra’ wal-Mi’raj', ar: 'الإسراء والمعراج', ku: 'ئیسرا و میعراج' }, desc: { en: 'Miraculous night journey and gift of five daily prayers.', ar: 'الرحلة المعجزة وفرض الصلوات الخمس.', ku: 'گەشتی شەوانە و واجببوونی پێنج نوێژەکە.' } },
+      { year: '622 CE', title: { en: 'The Hijrah to Madinah', ar: 'الهجرة إلى المدينة', ku: 'کۆچ بۆ مەدینە' }, desc: { en: 'Start of the Islamic Hijri calendar.', ar: 'بداية التقويم الهجري وبناء الدولة.', ku: 'سەرەتای مێژووی کۆچی.' } },
+      { year: '624 CE', title: { en: 'Battle of Badr', ar: 'غزوة بدر', ku: 'غەزای بەدر' }, desc: { en: 'Yawm al-Furqan — the Day of Criterion.', ar: 'يوم الفرقان الذي نصر الله فيه المؤمنين.', ku: 'ڕۆژی فورقان و سەرکەوتنی باوەڕداران.' } },
+      { year: '628 CE', title: { en: 'Treaty of Hudaybiyyah', ar: 'صلح الحديبية', ku: 'پەیمانی حودەیبییە' }, desc: { en: 'Peace treaty praised as a "Clear Victory".', ar: 'صلح سماه القرآن «فتحاً مبيناً».', ku: 'پەیمانی ئاشتی کە بە سەرکەوتنی ئاشکرا ناوبرا.' } },
+      { year: '630 CE', title: { en: 'Opening of Makkah', ar: 'فتح مكة', ku: 'فەتحی مەککە' }, desc: { en: 'Peaceful entry and general amnesty.', ar: 'دخول مكة متواضعاً والعفو العام.', ku: 'چوونە ژوورەوەی ئاشتیانە و لێبوردنی گشتی.' } },
+      { year: '632 CE', title: { en: 'Farewell Pilgrimage', ar: 'حجة الوداع', ku: 'حەجی ماڵئاوایی' }, desc: { en: 'Timeless sermon on equality and compassion.', ar: 'خطبة المساواة والرحمة وإتمام الرسالة.', ku: 'وتاری یەکسانی و میهرەبانی.' } }
+    ];
+
+    const STORIES = [
+      { id: 'st-taif', cat: { en: 'Mercy', ar: 'الرحمة', ku: 'میهرەبانی' }, title: { en: 'Mercy at Ta’if', ar: 'الرحمة في الطائف', ku: 'میهرەبانی لە تائیف' }, body: { en: 'Rejected and stoned at Ta’if, the Prophet ﷺ declined the offer to crush the city and prayed for their descendants to be guided. (Sahih al-Bukhari)', ar: 'حين رُمي بالحجارة في الطائف، رفض ﷺ أن يُطبق عليهم الجبال ودعا أن يُخرج الله من أصلابهم من يعبده. (صحيح البخاري)', ku: 'کاتێک لە تائیف بەردی تێگیرا، پێغەمبەر ﷺ ڕەتی کردەوە شارەکە وێران بکرێت و دوعای هیدایەتی بۆ نەوەکانیان کرد. (سەحیحی بوخاری)' } },
+      { id: 'st-dog', cat: { en: 'Kindness', ar: 'الرفق', ku: 'دڵنەرمی' }, title: { en: 'Kindness to Animals', ar: 'الرفق بالحيوان', ku: 'میهرەبانی بۆ ئاژەڵان' }, body: { en: 'A thirsty man gave water to a panting dog and Allah forgave him. The Prophet ﷺ said: "In every living being there is a reward." (Sahih al-Bukhari & Muslim)', ar: 'سقى رجل كلباً يلهث فغفر الله له، وقال ﷺ: «في كل كبد رطبة أجر». (صحيح البخاري ومسلم)', ku: 'پیاوێک ئاوی بە سەگێکی تینو دا و خوا لێی خۆشبوو. پێغەمبەر ﷺ فەرمووی: لە هەموو گیانلەبەرێکدا پاداشت هەیە.' } },
+      { id: 'st-makkah', cat: { en: 'Forgiveness', ar: 'العفو', ku: 'لێبوردەیی' }, title: { en: 'Day of Forgiveness in Makkah', ar: 'يوم العفو في مكة', ku: 'ڕۆژی لێبوردەیی لە مەککە' }, body: { en: 'Entering Makkah peacefully after 21 years, he forgave his former persecutors saying: "Go, for you are free."', ar: 'دخل مكة فاتحاً وعفا عن أهلها قائلاً: «لا تثريب عليكم اليوم، اذهبوا فأنتم الطلقاء».', ku: 'لە دوای ٢١ ساڵ، بە ئاشتی گەڕایەوە مەککە و لە دوژمنانی خۆشبوو.' } }
+    ];
+
+    const VALUES = [
+      { icon: '🌿', title: { en: 'Kindness (Rifq)', ar: 'الرفق', ku: 'دڵنەرمی' }, desc: { en: '"Kindness adds beauty to everything." (Sahih Muslim)', ar: '«إن الرفق لا يكون في شيء إلا زانه». (صحيح مسلم)', ku: '«نەرمونیانی هەموو شتێک جوان دەکات». (موسلیم)' } },
+      { icon: '💎', title: { en: 'Honesty (Sidq)', ar: 'الصدق', ku: 'ڕاستگۆیی' }, desc: { en: '"Truthfulness leads to righteousness." (Sahih al-Bukhari)', ar: '«إن الصدق يهدي إلى البر». (صحيح البخاري)', ku: '«ڕاستگۆیی بەرەو چاکەت دەبات». (بوخاری)' } },
+      { icon: '🌙', title: { en: 'Patience (Sabr)', ar: 'الصبر', ku: 'ئارامگرتن' }, desc: { en: '"No gift is better than patience." (Sahih al-Bukhari)', ar: '«وما أُعطي أحد عطاءً خيراً من الصبر». (صحيح البخاري)', ku: '«هیچ دیارییەک باشتر نییە لە ئارامگرتن». (بوخاری)' } },
+      { icon: '🕊️', title: { en: 'Forgiveness (Afw)', ar: 'العفو', ku: 'لێبوردەیی' }, desc: { en: '"Forgiveness increases a servant in honor." (Sahih Muslim)', ar: '«وما زاد الله عبداً بعفو إلا عزّاً». (صحيح مسلم)', ku: '«لێبوردەیی شکۆی بەندە زیاد دەکات». (موسلیم)' } },
+      { icon: '💛', title: { en: 'Mercy (Rahmah)', ar: 'الرحمة', ku: 'میهرەبانی' }, desc: { en: '"The merciful are shown mercy." (Sunan at-Tirmidhi)', ar: '«الراحمون يرحمهم الرحمن». (سنن الترمذي)', ku: '«خوا ڕەحم بە میهرەبانەکان دەکات». (تیرمیزی)' } },
+      { icon: '✨', title: { en: 'Good Manners', ar: 'حسن الخلق', ku: 'ڕەوشتی جوان' }, desc: { en: '"The best among you have the best character." (Sahih al-Bukhari)', ar: '«إن من خياركم أحسنكم أخلاقاً». (صحيح البخاري)', ku: '«باشترینتان خاوەنی جوانترین ڕەوشتە». (بوخاری)' } }
+    ];
+
+    const COMPANIONS = [
+      { name: { en: 'Abu Bakr as-Siddiq (RA)', ar: 'أبو بكر الصديق', ku: 'ئەبوبەکری سدیق' }, role: { en: 'First Caliph', ar: 'أول الخلفاء الراشدين', ku: 'یەکەم خەلیفە' }, contrib: { en: 'First adult man to accept Islam, Hijrah companion, freed Bilal, compiled the Quran.', ar: 'أول من آمن من الرجال ورفيق الهجرة وجامع القرآن.', ku: 'یەکەم پیاو باوەڕی هێنا، هاوەڵی کۆچ بوو و قورئانی کۆکردەوە.' } },
+      { name: { en: 'Umar ibn al-Khattab (RA)', ar: 'عمر بن الخطاب', ku: 'عومەری کوڕی خەتاب' }, role: { en: 'Al-Faruq — Second Caliph', ar: 'الفاروق', ku: 'ئەلفاروق' }, contrib: { en: 'Renowned for justice, established the Hijri calendar and civic welfare.', ar: 'عُرف بعدله ووضع التقويم الهجري وأسس الدواوين.', ku: 'بە دادپەروەری ناسرا و مێژووی کۆچی دانا.' } },
+      { name: { en: 'Khadijah bint Khuwaylid (RA)', ar: 'خديجة بنت خويلد', ku: 'خەدیجەی کچی خوەیلید' }, role: { en: 'Mother of the Believers', ar: 'أم المؤمنين', ku: 'دایکی باوەڕداران' }, contrib: { en: 'First person to believe in the Prophet ﷺ and steadfast pillar of support.', ar: 'أول من آمن بالنبي ﷺ وثبتت قلبه بعد الوحي.', ku: 'یەکەم کەس باوەڕی هێنا و پشتیوانی پێغەمبەر بوو.' } },
+      { name: { en: 'Ali ibn Abi Talib (RA)', ar: 'علي بن أبي طالب', ku: 'عەلی کوڕی ئەبوتاڵیب' }, role: { en: 'Fourth Caliph', ar: 'رابع الخلفاء الراشدين', ku: 'چوارەم خەلیفە' }, contrib: { en: 'First youth to accept Islam, famed for courage and deep knowledge.', ar: 'أول من آمن من الفتيان وعُرف بالشجاعة والعلم.', ku: 'یەکەم گەنج باوەڕی هێنا و بە زانست و ئازایەتی ناسرا.' } },
+      { name: { en: 'Bilal ibn Rabah (RA)', ar: 'بلال بن رباح', ku: 'بیلالی کوڕی ڕەباح' }, role: { en: 'First Mu’adhdhin', ar: 'أول مؤذن', ku: 'یەکەم بانگدەر' }, contrib: { en: 'Stood firm saying "Ahad! Ahad!" and became the first caller to prayer.', ar: 'صبر مردداً «أحد أحد» وكان أول مؤذن في الإسلام.', ku: 'لە ژێر ئەشکەنجەدا دەیگوت ئەحەد ئەحەد و بووە یەکەم بانگدەر.' } }
+    ];
+
+    const LIBRARY = [
+      { id: 'lib-1', tag: { en: 'History', ar: 'تاريخ', ku: 'مێژوو' }, title: { en: 'Constitution of Madinah', ar: 'صحيفة المدينة', ku: 'بەڵگەنامەی مەدینە' }, text: { en: 'A historic civic charter guaranteeing justice, shared defense, and religious freedom for all citizens of Madinah.', ar: 'ميثاق مدني تاريخي ضمن العدل والتعايش وحرية العقيدة لجميع سكان المدينة.', ku: 'ڕێککەوتننامەیەکی مێژوویی کە دادپەروەری و ئازادی ئایینی بۆ هەمووان دابین کرد.' } },
+      { id: 'lib-2', tag: { en: 'Character', ar: 'أخلاق', ku: 'ڕەوشت' }, title: { en: 'The Prophet as a Teacher', ar: 'النبي ﷺ معلّماً', ku: 'پێغەمبەر ﷺ وەک مامۆستا' }, text: { en: 'He taught with patience, kindness, and clear examples, never harsh or insulting. (Sahih Muslim)', ar: 'كان يعلّم بالرفق واللين والتدرج دون قسوة أو تعنيف. (صحيح مسلم)', ku: 'بە ئارامگرتن و نەرمونیانی خەڵکی فێر دەکرد. (سەحیحی موسلیم)' } }
+    ];
+
+    const HADITHS = [
+      { id: 'h-1', cat: 'intentions', grade: 'Sahih', arabic: 'إِنَّمَا الأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى', source: 'Sahih al-Bukhari (1) & Muslim (1907)', en: 'Actions are judged by intentions, and every person will get what they intended.', ar: 'إنما تُقبل الأعمال بنيات أصحابها، ولكل امرئ ما نوى.', ku: 'کردەوەکان تەنها بەپێی نیەتەکان دەپێورێن و هەموو کەس ئەوەی دەست دەکەوێت کە لە نیەتیدایە.', exp: { en: 'Sincerity turns everyday good deeds into worship.', ar: 'الإخلاص يحوّل الأعمال اليومية إلى عبادة.', ku: 'دڵسۆزی کارە ڕۆژانەکان دەکاتە پەرستش.' } },
+      { id: 'h-2', cat: 'community', grade: 'Hasan', arabic: 'خَيْرُ النَّاسِ أَنْفَعُهُمْ لِلنَّاسِ', source: 'Al-Mu’jam al-Awsat', en: 'The best of people are those who are most beneficial to people.', ar: 'أفضل الناس أكثرهم نفعاً للآخرين.', ku: 'باشترین خەڵک ئەوانەن کە زۆرترین سوودیان بۆ خەڵک هەیە.', exp: { en: 'Serving others is a core sign of faith.', ar: 'خدمة الناس من علامات الإيمان الصادق.', ku: 'خزمەتکردنی خەڵک نیشانەی باوەڕی ڕاستە.' } },
+      { id: 'h-3', cat: 'manners', grade: 'Sahih', arabic: 'تَبَسُّمُكَ فِي وَجْهِ أَخِيكَ لَكَ صَدَقَةٌ', source: 'Sunan at-Tirmidhi (1956)', en: 'Your smiling in the face of your brother is charity.', ar: 'ابتسامتك في وجه أخيك صدقة.', ku: 'زەردەخەنەکەت لە ڕووی براکەتدا سەدەقەیە.', exp: { en: 'A kind smile spreads warmth and earns reward.', ar: 'الابتسامة الصادقة تنشر المحبة ويؤجر عليها المسلم.', ku: 'زەردەخەنەی پاک دڵخۆشی بڵاودەکاتەوە.' } },
+      { id: 'h-4', cat: 'mercy', grade: 'Sahih', arabic: 'الرَّاحِمُونَ يَرْحَمُهُمُ الرَّحْمَنُ', source: 'Sunan at-Tirmidhi (1924)', en: 'The merciful will be shown mercy by the Most Merciful.', ar: 'الراحمون يرحمهم الرحمن.', ku: 'میهرەبانەکان خوای میهرەبان ڕەحمیان پێدەکات.', exp: { en: 'Show mercy to all creation to receive Allah’s mercy.', ar: 'ارحموا الخلق ليرحمكم الخالق.', ku: 'میهرەبان بن لەگەڵ بوونەوەراندا.' } },
+      { id: 'h-5', cat: 'manners', grade: 'Sahih', arabic: 'إِنَّ الرِّفْقَ لَا يَكُونُ فِي شَيْءٍ إِلَّا زَانَهُ', source: 'Sahih Muslim (2594)', en: 'Kindness is not found in anything except that it beautifies it.', ar: 'إن الرفق لا يكون في شيء إلا زانه.', ku: 'نەرمونیانی لە هەر شتێکدا بێت جوانی دەکات.', exp: { en: 'Gentle speech and actions resolve conflicts better than anger.', ar: 'اللين في القول والعمل أثره أعمق من الغلظة.', ku: 'قسە و کرداری نەرم لە تووڕەیی کاریگەرترە.' } },
+      { id: 'h-6', cat: 'intentions', grade: 'Sahih', arabic: 'طَلَبُ الْعِلْمِ فَرِيضَةٌ عَلَى كُلِّ مُسْلِمٍ', source: 'Sunan Ibn Majah (224)', en: 'Seeking knowledge is an obligation upon every Muslim.', ar: 'طلب العلم فريضة على كل مسلم.', ku: 'فێربوونی زانست لەسەر هەموو موسڵمانێک فەرزە.', exp: { en: 'Lifelong learning illuminates both faith and life.', ar: 'العلم المستمر ينير الإيمان والحياة.', ku: 'فێربوونی بەردەوام ژیان ڕووناک دەکاتەوە.' } },
+      { id: 'h-7', cat: 'manners', grade: 'Sahih', arabic: 'مَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الآخِرِ فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ', source: 'Sahih al-Bukhari (6018) & Muslim (47)', en: 'Whoever believes in Allah and the Last Day should speak good or remain silent.', ar: 'من كان يؤمن بالله واليوم الآخر فليقل خيراً أو ليصمت.', ku: 'هەر کەسێک باوەڕی بە خوا و ڕۆژی دوایی هەیە با قسەی خێر بکات یان بێدەنگ بێت.', exp: { en: 'Thoughtful speech protects hearts and strengthens brotherhood.', ar: 'الكلمة الطيبة تحفظ القلوب وتزيد المحبة.', ku: 'قسەی باش دڵەکان دەپارێزێت و برایەتی بەهێز دەکات.' } },
+      { id: 'h-8', cat: 'community', grade: 'Sahih', arabic: 'لَا يُؤْمِنُ أَحَدُكُمْ حَتَّى يُحِبَّ لِأَخِيهِ مَا يُحِبُّ لِنَفْسِهِ', source: 'Sahih al-Bukhari (13) & Muslim (45)', en: 'None of you truly believes until he loves for his brother what he loves for himself.', ar: 'لا يؤمن أحدكم حتى يحب لأخيه ما يحب لنفسه.', ku: 'هیچ یەکێکتان باوەڕی تەواو نابێت هەتا ئەوەی بۆ خۆی پێی خۆشە بۆ براکەشی پێی خۆش نەبێت.', exp: { en: 'True faith builds empathy, generosity, and fairness.', ar: 'الإيمان الصادق يبني المحبة والإنصاف بين الناس.', ku: 'باوەڕی ڕاستەقینە سۆز و دادپەروەری دروست دەکات.' } },
+      { id: 'h-9', cat: 'mercy', grade: 'Sahih', arabic: 'الْمُسْلِمُ مَنْ سَلِمَ الْمُسْلِمُونَ مِنْ لِسَانِهِ وَيَدِهِ', source: 'Sahih al-Bukhari (10) & Muslim (40)', en: 'A Muslim is the one from whose tongue and hand people are safe.', ar: 'المسلم من سلم المسلمون من لسانه ويده.', ku: 'موسڵمان ئەو کەسەیە کە خەڵک لە زمان و دەستی سەلامەت بن.', exp: { en: 'Peacefulness in speech and action is the hallmark of a believer.', ar: 'الأمان من الأذى باللسان واليد أساس الأخلاق.', ku: 'ئارامی لە قسە و کرداردا نیشانەی باوەڕدارە.' } },
+      { id: 'h-10', cat: 'manners', grade: 'Sahih', arabic: 'لَيْسَ الشَّدِيدُ بِالصُّرَعَةِ، إِنَّمَا الشَّدِيدُ الَّذِي يَمْلِكُ نَفْسَهُ عِنْدَ الْغَضَبِ', source: 'Sahih al-Bukhari (6114)', en: 'The strong one is not the one who overcomes others in wrestling, but the one who controls himself when angry.', ar: 'ليس الشديد بالصرعة، إنما الشديد الذي يملك نفسه عند الغضب.', ku: 'بەهێز ئەو کەسە نییە کە لە زۆرانبازیدا سەرکەوتوو بێت، بەڵکو ئەو کەسەیە کە لە کاتی تووڕەییدا خۆی کۆنترۆڵ دەکات.', exp: { en: 'Self-control during anger is real spiritual strength.', ar: 'ضبط النفس عند الغضب هو القوة الحقيقية.', ku: 'خۆگرتن لە کاتی تووڕەییدا هێزی ڕاستەقینەیە.' } },
+      { id: 'h-11', cat: 'intentions', grade: 'Sahih', arabic: 'الدُّعَاءُ هُوَ الْعِبَادَةُ', source: 'Sunan at-Tirmidhi (2969)', en: 'Supplication (Dua) is the essence of worship.', ar: 'الدعاء هو العبادة.', ku: 'دوعا و پاڕانەوە خۆی پەرستشە.', exp: { en: 'Turning to Allah in humble prayer connects the heart to its Creator.', ar: 'اللجوء إلى الله بالدعاء يربط القلب بخالقه.', ku: 'ڕووکردنە خوا بە دوعا دڵ بە پەروەردگار دەبەستێتەوە.' } },
+      { id: 'h-12', cat: 'mercy', grade: 'Sahih', arabic: 'وَمَا زَادَ اللَّهُ عَبْدًا بِعَفْوٍ إِلَّا عِزًّا', source: 'Sahih Muslim (2588)', en: 'Allah does not increase a servant who forgives except in honor.', ar: 'وما زاد الله عبداً بعفو إلا عزّاً.', ku: 'خوا تەنها شکۆی بەندەیەک زیاد دەکات بەهۆی لێبوردنەوە.', exp: { en: 'Forgiveness elevates your dignity and brings peace of mind.', ar: 'العفو يرفع قدر الإنسان ويجلب الطمأنينة.', ku: 'لێبوردەیی پلەت بەرز دەکاتەوە و ئارامی دەبەخشێت.' } }
+    ];
+
+    const QUIZZES = [
+      { diff: 'easy', q: { en: 'Where was Prophet Muhammad ﷺ born?', ar: 'أين وُلد النبي محمد ﷺ؟', ku: 'پێغەمبەر ﷺ لە کوێ لەدایکبوو؟' }, opts: { en: ['Madinah','Makkah','Ta’if','Jerusalem'], ar: ['المدينة','مكة','الطائف','القدس'], ku: ['مەدینە','مەککە','تائیف','قودس'] }, ans: 1, exp: { en: 'He was born in Makkah (c. 570 CE).', ar: 'وُلد في مكة عام ٥٧٠ م.', ku: 'لە مەککە لە ساڵی ٥٧٠ ز لەدایکبوو.' } },
+      { diff: 'easy', q: { en: 'Who was the first person to believe in him?', ar: 'من أول من آمن بالنبي ﷺ؟', ku: 'یەکەم کەس کێ بوو باوەڕی هێنا؟' }, opts: { en: ['Abu Bakr','Umar','Khadijah (RA)','Bilal'], ar: ['أبو بكر','عمر','خديجة','بلال'], ku: ['ئەبوبەکر','عومەر','خەدیجە','بیلال'] }, ans: 2, exp: { en: 'Khadijah bint Khuwaylid (RA).', ar: 'السيدة خديجة بنت خويلد رضي الله عنها.', ku: 'خاتوو خەدیجەی کچی خوەیلید.' } },
+      { diff: 'medium', q: { en: 'What title meant "The Truthful, The Trustworthy"?', ar: 'ما اللقب الذي يعني الصادق الأمين؟', ku: 'نازناوی پێغەمبەر پێش پێغەمبەرایەتی چی بوو؟' }, opts: { en: ['Al-Faruq','Al-Sadiq Al-Amin','Asadullah','Al-Ghani'], ar: ['الفاروق','الصادق الأمين','أسد الله','الغني'], ku: ['ئەلفاروق','ئەلسادق ئەلئەمین','ئەسەدوڵڵا','ئەلغەنی'] }, ans: 1, exp: { en: 'People of Makkah called him Al-Sadiq Al-Amin.', ar: 'لقّبه أهل مكة بالصادق الأمين.', ku: 'خەڵکی مەککە پێیان دەگوت ئەلسادق ئەلئەمین.' } },
+      { diff: 'medium', q: { en: 'Which migration started the Hijri calendar?', ar: 'أي هجرة بدأت التقويم الهجري؟', ku: 'کام کۆچ سەرەتای مێژووی کۆچییە؟' }, opts: { en: ['Abyssinia','Ta’if','Madinah','Yemen'], ar: ['الحبشة','الطائف','المدينة','اليمن'], ku: ['حەبەشە','تائیف','مەدینە','یەمەن'] }, ans: 2, exp: { en: 'The Hijrah to Madinah in 622 CE.', ar: 'الهجرة إلى المدينة المنورة عام ٦٢٢ م.', ku: 'کۆچ بۆ مەدینە لە ساڵی ٦٢٢ ز.' } },
+      { diff: 'hard', q: { en: 'Which treaty was called "Fathan Mubina" (Clear Victory) in the Quran?', ar: 'أي صلح سماه القرآن «فتحاً مبيناً»؟', ku: 'کام پەیماننامە لە قورئاندا بە سەرکەوتنی ئاشکرا ناوبرا؟' }, opts: { en: ['Hudaybiyyah','Aqabah','Badr','Khandaq'], ar: ['الحديبية','العقبة','بدر','الخندق'], ku: ['حودەیبییە','عەقەبە','بەدر','خەندەق'] }, ans: 0, exp: { en: 'The Treaty of Hudaybiyyah in 628 CE.', ar: 'صلح الحديبية سنة ٦ هـ (٦٢٨ م).', ku: 'پەیمانی حودەیبییە لە ساڵی ٦ی کۆچی.' } },
+      { diff: 'hard', q: { en: 'What historic document guaranteed rights for all tribes of Madinah?', ar: 'ما الوثيقة التي ضمنت حقوق أهل المدينة؟', ku: 'ناوی ئەو بەڵگەنامەیە چییە کە مافی هەموو پێکهاتەکانی مەدینەی پاراست؟' }, opts: { en: ['Hilf al-Fudul','Constitution of Madinah','Treaty of Ta’if','Charter of Makkah'], ar: ['حلف الفضول','صحيفة المدينة','ميثاق الطائف','عهد مكة'], ku: ['حیلفولفووزوڵ','بەڵگەنامەی مەدینە','پەیمانی تائیف','بەڵگەنامەی مەککە'] }, ans: 1, exp: { en: 'The Constitution of Madinah (Sahifat al-Madinah).', ar: 'صحيفة المدينة المنورة.', ku: 'بەڵگەنامەی مەدینە.' } },
+      { diff: 'easy', q: { en: 'What was the name of the Prophet’s ﷺ mother?', ar: 'ما اسم أم النبي ﷺ؟', ku: 'ناوی دایکی پێغەمبەر ﷺ چی بوو؟' }, opts: { en: ['Aminah bint Wahb','Halimah','Aisha','Fatimah'], ar: ['آمنة بنت وهب','حليمة','عائشة','فاطمة'], ku: ['ئامینە کچی وەهب','حەلیمە','عائیشە','فاتیمە'] }, ans: 0, exp: { en: 'His mother was Aminah bint Wahb.', ar: 'أمه آمنة بنت وهب رضي الله عنها.', ku: 'دایکی ئامینە کچی وەهب بوو.' } },
+      { diff: 'easy', q: { en: 'How many daily prayers were gifted during Al-Isra’ wal-Mi’raj?', ar: 'كم عدد الصلوات المفروضة في الإسراء والمعراج؟', ku: 'لە ئیسرا و میعراجدا چەند نوێژ واجب کران؟' }, opts: { en: ['3','4','5','7'], ar: ['٣','٤','٥','٧'], ku: ['٣','٤','٥','٧'] }, ans: 2, exp: { en: 'Five daily prayers.', ar: 'الصلوات الخمس اليومية.', ku: 'پێنج نوێژی ڕۆژانە.' } },
+      { diff: 'medium', q: { en: 'Who was the Prophet’s ﷺ companion in the cave during the Hijrah?', ar: 'من كان رفيق النبي ﷺ في الغار أثناء الهجرة؟', ku: 'هاوەڵی پێغەمبەر ﷺ لە ئەشکەوتەکە لە کاتی کۆچدا کێ بوو؟' }, opts: { en: ['Umar','Abu Bakr as-Siddiq (RA)','Uthman','Ali'], ar: ['عمر','أبو بكر الصديق','عثمان','علي'], ku: ['عومەر','ئەبوبەکری سدیق','عوسمان','عەلی'] }, ans: 1, exp: { en: 'Abu Bakr as-Siddiq (RA) accompanied him in Cave Thawr.', ar: 'أبو بكر الصديق رضي الله عنه في غار ثور.', ku: 'ئەبوبەکری سدیق لە ئەشکەوتی سەور.' } },
+      { diff: 'medium', q: { en: 'Who was the first Mu’adhdhin (caller to prayer) in Islam?', ar: 'من هو أول مؤذن في الإسلام؟', ku: 'یەکەم بانگدەر لە ئیسلامدا کێ بوو؟' }, opts: { en: ['Bilal ibn Rabah (RA)','Zayd','Salman','Anas'], ar: ['بلال بن رباح','زيد','سلمان','أنس'], ku: ['بیلالی کوڕی ڕەباح','زەید','سەلمان','ئەنەس'] }, ans: 0, exp: { en: 'Bilal ibn Rabah (RA).', ar: 'بلال بن رباح رضي الله عنه.', ku: 'بیلالی کوڕی ڕەباح.' } },
+      { diff: 'hard', q: { en: 'At what age did Prophet Muhammad ﷺ pass away?', ar: 'في أي عمر توفي النبي ﷺ؟', ku: 'پێغەمبەر ﷺ لە تەمەنی چەند ساڵیدا کۆچی دوایی کرد؟' }, opts: { en: ['60','61','63','65'], ar: ['٦٠','٦١','٦٣','٦٥'], ku: ['٦٠','٦١','٦٣','٦٥'] }, ans: 2, exp: { en: 'He passed away in Madinah at age 63.', ar: 'توفي في المدينة المنورة عن عمر ٦٣ عاماً.', ku: 'لە مەدینە لە تەمەنی ٦٣ ساڵیدا کۆچی دوایی کرد.' } },
+      { diff: 'hard', q: { en: 'Which pact in Makkah helped protect the oppressed before prophethood?', ar: 'ما الحلف الذي نصر المظلومين في مكة قبل البعثة؟', ku: 'کام پەیمان لە مەککە پێش پێغەمبەرایەتی بەرگری لە ستەملێکراوان کرد؟' }, opts: { en: ['Hilf al-Fudul','Treaty of Badr','Hudaybiyyah','Aqabah'], ar: ['حلف الفضول','بدر','الحديبية','العقبة'], ku: ['حیلفولفووزوڵ','بەدر','حودەیبییە','عەقەبە'] }, ans: 0, exp: { en: 'Hilf al-Fudul (the Pact of the Virtuous).', ar: 'حلف الفضول لنصرة المظلوم.', ku: 'پەیمانی حیلفولفووزوڵ.' } }
+    ];
+
+    const KIDS_CARDS = [
+      { emoji: '😊', title: { en: 'Smile!', ar: 'ابتسم!', ku: 'زەردەخەنە بکە!' }, text: { en: 'Smiling is a simple charity every kid can give today.', ar: 'الابتسامة صدقة سهلة يستطيع كل طفل تقديمها.', ku: 'زەردەخەنە سەدەقەیەکی ئاسانە کە هەموو منداڵێک دەتوانێت بیدات.' } },
+      { emoji: '🐱', title: { en: 'Be Kind to Animals', ar: 'ارفق بالحيوانات', ku: 'میهرەبان بە لەگەڵ ئاژەڵان' }, text: { en: 'Give water and gentle care to cats, birds, and pets.', ar: 'أعطِ الماء واعتنِ بالقطط والطيور بلطف.', ku: 'ئاو بدە بە پشیلە و باڵندەکان و ئاگاداریان بە.' } },
+      { emoji: '🗣️', title: { en: 'Always Tell the Truth', ar: 'قل الصدق دائماً', ku: 'هەمیشە ڕاستی بڵێ' }, text: { en: 'Prophet Muhammad ﷺ was called the Truthful.', ar: 'كان النبي ﷺ يُلقب بالصادق الأمين.', ku: 'پێغەمبەر ﷺ نازناوی ڕاستگۆی هەبوو.' } },
+      { emoji: '🤲', title: { en: 'Say Bismillah & Alhamdulillah', ar: 'قل بسم الله والحمد لله', ku: 'بڵێ بیسمیلا و ئەلحەمدولیلا' }, text: { en: 'Start every meal with Bismillah and thank Allah with Alhamdulillah.', ar: 'ابدأ طعامك بـ بسم الله واشكر الله بـ الحمد لله.', ku: 'پێش نانخواردن بڵێ بیسمیلا و لە کۆتاییدا بڵێ ئەلحەمدولیلا.' } },
+      { emoji: '💛', title: { en: 'Respect Parents', ar: 'احترم والديك', ku: 'ڕێزی دایک و باوک بگرە' }, text: { en: 'Speaking gently to Mom and Dad makes Allah very happy.', ar: 'الكلام اللطيف مع الوالدين يرضي الله تعالى.', ku: 'قسەی نەرم و ڕێزگرتن لە دایک و باوک خوا پێی خۆشە.' } },
+      { emoji: '🤝', title: { en: 'Share With Friends', ar: 'شارك أصدقاءك', ku: 'شت لەگەڵ هاوڕێکانت بەش بکە' }, text: { en: 'Sharing toys, snacks, and kindness brings barakah and joy.', ar: 'مشاركة الألعاب والطعام تنشر الفرح والبركة.', ku: 'بەشکردن و یارمەتیدانی هاوڕێکانت دڵخۆشی دەهێنێت.' } }
+    ];
+
+    // =========================================================================
+    // HELPERS: THEME, TOAST, BOOKMARKS, ADVANCED AUDIO
+    // =========================================================================
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.classList.remove('hidden');
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => el.classList.add('hidden'), 3000);
+    }
+
+    function applyThemeAndLang() {
+      document.documentElement.setAttribute('data-theme', state.theme || 'emerald');
+      const isRtl = state.lang === 'ar' || state.lang === 'ku';
+      document.documentElement.lang = state.lang;
+      document.documentElement.dir = isRtl ? 'rtl' : 'ltr';
+      document.documentElement.style.setProperty('--font-scale', state.fontLarge ? '1.12' : '1');
+
+      document.getElementById('brandTitle').textContent = t('brand');
+      document.getElementById('brandSubtitle').textContent = t('subtitle');
+      document.getElementById('searchBtnLabel').textContent = t('search');
+      document.getElementById('searchInput').placeholder = t('searchPlaceholder');
+      document.getElementById('bookmarksModalTitle').textContent = t('bookmarks');
+      document.getElementById('closeBookmarksBtn').textContent = t('close');
+      document.getElementById('headerAvatar').textContent = state.profile.avatar;
+      document.getElementById('headerUserName').textContent = state.profile.name;
+      document.getElementById('dayNightBtn').textContent = state.theme === 'black' ? '☀️' : '🌙';
+      document.getElementById('footerBrand').textContent = t('brand');
+
+      document.querySelectorAll('.lang-btn').forEach(btn => {
+        const active = btn.dataset.lang === state.lang;
+        btn.style.backgroundColor = active ? 'var(--accent-dark)' : 'transparent';
+        btn.style.color = active ? '#fff' : 'var(--text-muted)';
+      });
+
+      const badge = document.getElementById('bookmarkCountBadge');
+      if (state.bookmarks.length) { badge.textContent = state.bookmarks.length; badge.classList.remove('hidden'); }
+      else badge.classList.add('hidden');
+
+      renderNav();
+    }
+
+    function isBookmarked(id) { return state.bookmarks.some(b => b.id === id); }
+    function toggleBookmark(item) {
+      const i = state.bookmarks.findIndex(b => b.id === item.id);
+      if (i >= 0) { state.bookmarks.splice(i, 1); showToast('Removed from favorites.'); }
+      else { state.bookmarks.push(item); showToast('Saved to favorites!'); }
+      saveState(); applyThemeAndLang(); renderView();
+    }
+
+    // Advanced Sentence-by-Sentence Speech Synthesis
+    function getBestVoice(langCode) {
+      if (!('speechSynthesis' in window)) return null;
+      const voices = window.speechSynthesis.getVoices() || [];
+      if (state.audio.voiceName) {
+        const exact = voices.find(v => v.name === state.audio.voiceName);
+        if (exact) return exact;
+      }
+      const pref = langCode === 'ku' ? ['ckb', 'ku', 'ar'] : (langCode === 'ar' ? ['ar'] : ['en']);
+      for (const code of pref) {
+        const matches = voices.filter(v => v.lang.toLowerCase().startsWith(code));
+        if (matches.length) {
+          const fem = matches.find(v => /female|samantha|zira|hoda|salma|laila|sara/i.test(v.name));
+          const male = matches.find(v => /male|david|mark|tarek|maged|hamza/i.test(v.name));
+          if (state.audio.voiceGender === 'female' && fem) return fem;
+          if (state.audio.voiceGender === 'male' && male) return male;
+          return matches[0];
+        }
+      }
+      return null;
+    }
+
+    function speakSentenceAt(idx) {
+      if (!('speechSynthesis' in window)) {
+        showToast('Audio narration is not supported in this browser.');
+        return;
+      }
+      if (idx < 0 || idx >= audioCtx.sentences.length) {
+        audioCtx.active = false;
+        document.getElementById('audioBar').classList.add('hidden');
+        return;
+      }
+      audioCtx.idx = idx;
+      audioCtx.paused = false;
+      const sentence = audioCtx.sentences[idx];
+      window.speechSynthesis.cancel();
+      const u = new SpeechSynthesisUtterance(sentence);
+      u.lang = state.lang === 'ar' ? 'ar-SA' : (state.lang === 'ku' ? 'ckb-IQ' : 'en-US');
+      const v = getBestVoice(state.lang);
+      if (v) u.voice = v;
+      u.rate = Number(state.audio.speed) || 1;
+      u.volume = Number(state.audio.volume) ?? 1;
+
+      document.getElementById('audioTitle').textContent = audioCtx.title;
+      document.getElementById('audioCurrentSentence').textContent = sentence;
+      document.getElementById('audioPauseBtn').textContent = 'Pause';
+      document.getElementById('audioVoiceBadge').textContent = v ? `Voice: ${v.name}` : (state.lang === 'ku' ? 'Device Kurdish TTS fallback' : 'Default device voice');
+      document.getElementById('audioBar').classList.remove('hidden');
+
+      u.onend = () => { if (audioCtx.active && !audioCtx.paused) speakSentenceAt(idx + 1); };
+      window.speechSynthesis.speak(u);
+    }
+
+    function startAudio(title, fullText) {
+      const sentences = fullText.split(/(?<=[.!?؟])\s+/).filter(Boolean);
+      audioCtx = { active: true, paused: false, title, sentences: sentences.length ? sentences : [fullText], idx: 0, fullText };
+      if (state.lang === 'ku') {
+        const voices = ('speechSynthesis' in window) ? window.speechSynthesis.getVoices() : [];
+        const hasKu = voices.some(v => /^(ckb|ku)/i.test(v.lang));
+        if (!hasKu) showToast('Note: Your device lacks a native Kurdish (Sorani) voice pack; using closest available voice.');
+      }
+      speakSentenceAt(0);
+    }
+
+    // =========================================================================
+    // NAVIGATION
+    // =========================================================================
+    const NAV_KEYS = ['home','life','events','timeline','stories','values','companions','library','hadith','quiz','kids','wallpapers','profile','settings'];
+    function renderNav() {
+      const desktop = document.getElementById('navLinksContainer');
+      const mobile = document.getElementById('mobileNavLinks');
+      desktop.innerHTML = NAV_KEYS.map(k => `<button data-nav="${k}" class="nav-pill whitespace-nowrap px-3 py-1.5 rounded-full text-xs font-semibold border theme-border ${currentView===k?'active':''}">${UI[state.lang].nav[k]}</button>`).join('');
+      mobile.innerHTML = NAV_KEYS.map(k => `<button data-nav="${k}" class="nav-pill px-2.5 py-2 rounded-xl text-xs font-semibold border theme-border text-center ${currentView===k?'active':''}">${UI[state.lang].nav[k]}</button>`).join('');
+      document.querySelectorAll('[data-nav]').forEach(btn => btn.addEventListener('click', () => {
+        currentView = btn.dataset.nav;
+        document.getElementById('mobileNavDrawer').classList.add('hidden');
+        renderNav(); renderView(); window.scrollTo({ top: 0, behavior: 'smooth' });
+      }));
+    }
+
+    // =========================================================================
+    // VIEW RENDERERS
+    // =========================================================================
+    function renderView() {
+      const m = document.getElementById('appMain');
+      m.className = 'flex-1 max-w-7xl w-full mx-auto px-3 sm:px-6 py-5 sm:py-7 fade-in';
+      const views = {
+        home: renderHome, life: renderLife, events: renderEvents, timeline: renderTimeline,
+        stories: renderStories, values: renderValues, companions: renderCompanions,
+        library: renderLibrary, hadith: renderHadithLibrary, quiz: renderQuizCenter,
+        kids: renderKids, notes: renderNotes, wallpapers: renderWallpapers,
+        profile: renderProfile, settings: renderSettings
+      };
+      m.innerHTML = (views[currentView] || renderHome)();
+      bindDynamicEvents();
+    }
+
+    function renderHome() {
+      const pct = Math.round(((state.completedLessons.length + state.completedStories.length) / (LIFE_CHAPTERS.length + STORIES.length)) * 100);
+      return `
+        <section class="islamic-pattern rounded-3xl p-6 sm:p-10 text-white border-2 border-[var(--accent-gold)] shadow-xl relative overflow-hidden">
+          <div class="max-w-3xl relative z-10">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-[var(--accent-gold-light)]/40 text-[var(--accent-gold-light)] text-xs font-semibold mb-3">✦ ${t('heroBadge')}</div>
+            <h1 class="font-serif text-3xl sm:text-4xl md:text-5xl font-bold leading-tight">${t('heroTitle')}</h1>
+            <p class="mt-3 text-sm sm:text-base text-white/90">${t('heroSubtitle')}</p>
+            <div class="mt-6 flex flex-wrap gap-3">
+              <button data-goto="life" class="px-5 py-2.5 rounded-full bg-[var(--accent-gold)] text-[#111] font-bold text-sm shadow">${t('startJourney')}</button>
+              <button data-goto="quiz" class="px-5 py-2.5 rounded-full bg-white/15 border border-white/30 text-white font-semibold text-sm">${t('takeQuiz')}</button>
+              <button data-goto="settings" class="px-5 py-2.5 rounded-full bg-white/10 border border-[var(--accent-gold-light)]/40 text-[var(--accent-gold-light)] font-semibold text-sm">🎨 ${UI[state.lang].nav.settings}</button>
+            </div>
+          </div>
+        </section>
+
+        <section class="mt-6 grid grid-cols-2 sm:grid-cols-4 gap-3">
+          <div class="theme-card rounded-2xl p-4 text-center"><div class="text-2xl font-bold theme-accent-text">${pct}%</div><div class="text-xs theme-muted">Progress</div></div>
+          <div class="theme-card rounded-2xl p-4 text-center"><div class="text-2xl font-bold theme-accent-text">${state.completedLessons.length}/${LIFE_CHAPTERS.length}</div><div class="text-xs theme-muted">${UI[state.lang].nav.life}</div></div>
+          <div class="theme-card rounded-2xl p-4 text-center"><div class="text-2xl font-bold theme-accent-text">${state.quizBestScore}/${QUIZZES.length}</div><div class="text-xs theme-muted">Best Quiz</div></div>
+          <div class="theme-card rounded-2xl p-4 text-center"><div class="text-2xl font-bold theme-gold-text">${HADITHS.length}</div><div class="text-xs theme-muted">${UI[state.lang].nav.hadith}</div></div>
+        </section>
+
+        <section class="mt-6 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3">
+          ${[
+            ['life','🕌'],['hadith','✨'],['stories','📖'],['quiz','🏆'],['kids','🧒'],
+            ['companions','⭐'],['values','🌿'],['wallpapers','🖼️'],['profile','👤'],['settings','⚙️']
+          ].map(([k, ic]) => `
+            <button data-goto="${k}" class="theme-card rounded-2xl p-4 text-start hover:border-[var(--accent-gold)] transition">
+              <div class="text-2xl mb-2">${ic}</div>
+              <div class="font-serif font-bold text-sm theme-accent-text">${UI[state.lang].nav[k]}</div>
+            </button>
+          `).join('')}
+        </section>
+      `;
+    }
+
+    function renderLife() {
+      return `<h1 class="font-serif text-3xl font-bold theme-accent-text mb-5">${UI[state.lang].nav.life}</h1>
+      <div class="space-y-4">${LIFE_CHAPTERS.map(ch => {
+        const done = state.completedLessons.includes(ch.id);
+        const saved = isBookmarked(ch.id);
+        return `<article class="theme-card rounded-2xl p-5">
+          <div class="flex flex-wrap justify-between gap-2 mb-2">
+            <div><span class="text-xs font-bold theme-gold-text">${ch.period[state.lang]}</span><h2 class="font-serif text-xl font-bold theme-accent-text">${ch.title[state.lang]}</h2></div>
+            <div class="flex flex-wrap gap-1.5">
+              <button data-speak-title="${ch.title[state.lang]}" data-speak-text="${ch.body[state.lang]}" class="px-3 py-1 rounded-full theme-soft text-xs font-bold theme-accent-text">🔊 ${t('listen')}</button>
+              <button data-bm-id="${ch.id}" data-bm-type="life" data-bm-title="${ch.title[state.lang]}" class="px-3 py-1 rounded-full border theme-border text-xs font-semibold">${saved?'★ '+t('saved'):'☆ '+t('save')}</button>
+              <button data-done-lesson="${ch.id}" class="px-3 py-1 rounded-full text-xs font-bold ${done?'theme-accent-bg':'theme-soft theme-accent-text'}">${done?'✓ '+t('done'):t('markDone')}</button>
+            </div>
+          </div>
+          <p class="text-sm sm:text-base leading-relaxed">${ch.body[state.lang]}</p>
+        </article>`;
+      }).join('')}</div>`;
+    }
+
+    function renderEvents() {
+      return `<h1 class="font-serif text-3xl font-bold theme-accent-text mb-5">${UI[state.lang].nav.events}</h1>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">${EVENTS.map(e => `
+        <div class="theme-card rounded-2xl p-5 flex gap-3 items-start">
+          <span class="px-2.5 py-1 rounded-xl theme-accent-bg text-xs font-bold shrink-0">${e.year}</span>
+          <div><h3 class="font-serif font-bold text-lg theme-accent-text">${e.title[state.lang]}</h3><p class="text-sm theme-muted mt-1">${e.desc[state.lang]}</p></div>
+        </div>`).join('')}</div>`;
+    }
+
+    function renderTimeline() {
+      return `<h1 class="font-serif text-3xl font-bold theme-accent-text mb-5">${UI[state.lang].nav.timeline}</h1>
+      <div class="relative ps-6 border-s-2 theme-border space-y-5">${EVENTS.map((e,i) => `
+        <div class="relative theme-card rounded-2xl p-5">
+          <span class="absolute top-6 -start-[31px] w-3.5 h-3.5 rounded-full bg-[var(--accent-gold)] border-2 border-white"></span>
+          <div class="text-xs font-bold theme-gold-text">${e.year} • #${i+1}</div>
+          <h3 class="font-serif font-bold text-lg theme-accent-text">${e.title[state.lang]}</h3>
+          <p class="text-sm theme-muted mt-1">${e.desc[state.lang]}</p>
+        </div>`).join('')}</div>`;
+    }
+
+    function renderStories() {
+      return `<h1 class="font-serif text-3xl font-bold theme-accent-text mb-5">${UI[state.lang].nav.stories}</h1>
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">${STORIES.map(s => {
+        const done = state.completedStories.includes(s.id);
+        const saved = isBookmarked(s.id);
+        return `<article class="theme-card rounded-2xl p-5 flex flex-col">
+          <div class="flex justify-between gap-2 mb-2">
+            <span class="px-2.5 py-0.5 rounded-full theme-soft text-xs font-bold theme-accent-text">${s.cat[state.lang]}</span>
+            <div class="flex gap-1.5">
+              <button data-speak-title="${s.title[state.lang]}" data-speak-text="${s.body[state.lang]}" class="px-2.5 py-1 rounded-full theme-soft text-xs font-bold theme-accent-text">🔊</button>
+              <button data-bm-id="${s.id}" data-bm-type="stories" data-bm-title="${s.title[state.lang]}" class="px-2.5 py-1 rounded-full border theme-border text-xs">${saved?'★':'☆'}</button>
+            </div>
+          </div>
+          <h2 class="font-serif text-xl font-bold theme-accent-text mb-2">${s.title[state.lang]}</h2>
+          <p class="text-sm leading-relaxed flex-1">${s.body[state.lang]}</p>
+          <div class="mt-4 pt-3 border-t theme-border text-end">
+            <button data-done-story="${s.id}" class="px-4 py-1.5 rounded-full text-xs font-bold ${done?'theme-accent-bg':'theme-soft theme-accent-text'}">${done?'✓ '+t('done'):t('markDone')}</button>
+          </div>
+        </article>`;
+      }).join('')}</div>`;
+    }
+
+    function renderValues() {
+      return `<h1 class="font-serif text-3xl font-bold theme-accent-text mb-5">${UI[state.lang].nav.values}</h1>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">${VALUES.map(v => `
+        <div class="theme-card rounded-2xl p-5"><div class="text-3xl mb-2">${v.icon}</div><h2 class="font-serif text-xl font-bold theme-accent-text">${v.title[state.lang]}</h2><p class="text-sm theme-muted mt-1">${v.desc[state.lang]}</p></div>`).join('')}</div>`;
+    }
+
+    function renderCompanions() {
+      return `<h1 class="font-serif text-3xl font-bold theme-accent-text mb-5">${UI[state.lang].nav.companions}</h1>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">${COMPANIONS.map(c => `
+        <div class="theme-card rounded-2xl p-5"><span class="px-2.5 py-0.5 rounded-full theme-soft text-xs font-bold theme-accent-text">${c.role[state.lang]}</span><h2 class="font-serif text-xl font-bold theme-accent-text mt-2">${c.name[state.lang]}</h2><p class="text-sm theme-muted mt-1">${c.contrib[state.lang]}</p></div>`).join('')}</div>`;
+    }
+
+    function renderLibrary() {
+      return `<h1 class="font-serif text-3xl font-bold theme-accent-text mb-5">${UI[state.lang].nav.library}</h1>
+      <div class="space-y-4">${LIBRARY.map(a => `
+        <article class="theme-card rounded-2xl p-5">
+          <div class="flex justify-between gap-2 mb-2"><span class="px-2.5 py-0.5 rounded-full theme-soft text-xs font-bold theme-accent-text">${a.tag[state.lang]}</span>
+          <button data-speak-title="${a.title[state.lang]}" data-speak-text="${a.text[state.lang]}" class="px-3 py-1 rounded-full theme-soft text-xs font-bold theme-accent-text">🔊 ${t('listen')}</button></div>
+          <h2 class="font-serif text-xl font-bold theme-accent-text">${a.title[state.lang]}</h2>
+          <p class="text-sm mt-2 leading-relaxed">${a.text[state.lang]}</p>
+        </article>`).join('')}</div>`;
+    }
+
+    function renderHadithLibrary() {
+      const cats = ['all','intentions','manners','mercy','community'];
+      const list = hadithFilter === 'all' ? HADITHS : HADITHS.filter(h => h.cat === hadithFilter);
+      return `
+        <div class="flex flex-wrap items-center justify-between gap-3 mb-5">
+          <h1 class="font-serif text-3xl font-bold theme-accent-text">${UI[state.lang].nav.hadith}</h1>
+          <div class="flex flex-wrap gap-1.5">
+            ${cats.map(c => `<button data-hcat="${c}" class="px-3 py-1 rounded-full text-xs font-bold border theme-border ${hadithFilter===c?'theme-accent-bg':'theme-card'}">${c.toUpperCase()}</button>`).join('')}
+          </div>
+        </div>
+        <div class="space-y-4">
+          ${list.map(h => {
+            const saved = isBookmarked(h.id);
+            return `<article class="theme-card rounded-2xl p-5">
+              <div class="flex justify-between gap-2 mb-3">
+                <span class="px-2.5 py-0.5 rounded-full theme-soft text-xs font-bold theme-accent-text">${h.grade} • ${h.source}</span>
+                <div class="flex gap-1.5">
+                  <button data-speak-title="${h.source}" data-speak-text="${h[state.lang]} ${h.exp[state.lang]}" class="px-3 py-1 rounded-full theme-soft text-xs font-bold theme-accent-text">🔊</button>
+                  <button data-bm-id="${h.id}" data-bm-type="hadith" data-bm-title="${h.en.slice(0,38)}..." class="px-3 py-1 rounded-full border theme-border text-xs font-bold">${saved?'★':'☆'}</button>
+                </div>
+              </div>
+              <p class="font-serif text-xl sm:text-2xl text-right leading-loose theme-accent-text mb-3" dir="rtl">${h.arabic}</p>
+              <p class="font-medium text-sm sm:text-base">"${h[state.lang]}"</p>
+              <p class="text-xs theme-muted mt-2 pt-2 border-t theme-border">${h.exp[state.lang]}</p>
+            </article>`;
+          }).join('')}
+        </div>`;
+    }
+
+    function renderQuizCenter() {
+      if (!quizSession.active) {
+        return `<div class="max-w-2xl mx-auto theme-card rounded-3xl p-6 sm:p-8 text-center">
+          <div class="text-4xl mb-3">🏆</div>
+          <h1 class="font-serif text-3xl font-bold theme-accent-text">${UI[state.lang].nav.quiz}</h1>
+          <div class="mt-4 flex flex-wrap justify-center gap-2">
+            ${['all','easy','medium','hard'].map(d => `<button data-qdiff="${d}" class="px-4 py-1.5 rounded-full text-xs font-bold border theme-border ${quizFilter===d?'theme-accent-bg':'theme-soft theme-accent-text'}">${d.toUpperCase()}</button>`).join('')}
+          </div>
+          <button id="startQuizBtn" class="mt-6 px-8 py-3 rounded-full theme-accent-bg font-bold text-sm">Start Quiz</button>
+          ${state.quizHistory.length ? `<div class="mt-6 pt-4 border-t theme-border text-start">
+            <div class="text-xs font-bold theme-muted mb-2">Recent History</div>
+            <div class="space-y-1 text-xs">${state.quizHistory.slice(-4).reverse().map(r => `<div class="flex justify-between p-2 rounded theme-soft"><span>${r.diff.toUpperCase()} • ${r.date}</span><span class="font-bold">${r.score}/${r.total}</span></div>`).join('')}</div>
+          </div>`:''}
+        </div>`;
+      }
+      if (quizSession.index >= quizSession.list.length) {
+        return `<div class="max-w-xl mx-auto theme-card rounded-3xl p-8 text-center">
+          <div class="text-5xl mb-2">🌟</div>
+          <h2 class="font-serif text-3xl font-bold theme-accent-text">${quizSession.score} / ${quizSession.list.length}</h2>
+          <button id="resetQuizBtn" class="mt-6 px-6 py-2.5 rounded-full theme-accent-bg text-sm font-bold">Back to Quiz Center</button>
+        </div>`;
+      }
+      const q = quizSession.list[quizSession.index];
+      return `<div class="max-w-2xl mx-auto theme-card rounded-3xl p-6">
+        <div class="flex justify-between text-xs font-bold theme-muted mb-4"><span>Q ${quizSession.index+1}/${quizSession.list.length} (${q.diff.toUpperCase()})</span><span>Score: ${quizSession.score}</span></div>
+        <h2 class="font-serif text-2xl font-bold theme-accent-text mb-4">${q.q[state.lang]}</h2>
+        <div class="space-y-2.5">${q.opts[state.lang].map((o,i) => {
+          let cls = 'theme-soft border theme-border';
+          if (quizSession.answered) {
+            if (i===q.ans) cls = 'bg-emerald-700 text-white border-emerald-700';
+            else if (i===quizSession.selected) cls = 'bg-red-100 text-red-900 border-red-400';
+          }
+          return `<button data-opt="${i}" ${quizSession.answered?'disabled':''} class="w-full text-start px-4 py-3 rounded-xl font-medium text-sm ${cls}">${o}</button>`;
+        }).join('')}</div>
+        ${quizSession.answered ? `<div class="mt-4 p-3 rounded-xl theme-soft text-sm"><strong>${quizSession.selected===q.ans?t('correct'):t('wrong')}</strong> ${q.exp[state.lang]}</div>
+          <div class="mt-4 text-end"><button id="nextQuizBtn" class="px-6 py-2 rounded-full theme-accent-bg text-xs font-bold">${quizSession.index+1<quizSession.list.length?t('next'):t('finish')}</button></div>`:''}
+      </div>`;
+    }
+
+    function renderKids() {
+      return `<h1 class="font-serif text-3xl font-bold theme-accent-text mb-2">${UI[state.lang].nav.kids}</h1>
+      <p class="text-sm theme-muted mb-5">Simple, joyful Islamic lessons designed for children and beginners.</p>
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">${KIDS_CARDS.map(c => `
+        <div class="theme-card rounded-3xl p-6 text-center">
+          <div class="text-5xl mb-3">${c.emoji}</div>
+          <h2 class="font-serif text-xl font-bold theme-accent-text">${c.title[state.lang]}</h2>
+          <p class="text-sm theme-muted mt-2">${c.text[state.lang]}</p>
+          <button data-speak-title="${c.title[state.lang]}" data-speak-text="${c.title[state.lang]}. ${c.text[state.lang]}" class="mt-4 px-4 py-1.5 rounded-full theme-soft text-xs font-bold theme-accent-text">🔊 ${t('listen')}</button>
+        </div>`).join('')}</div>`;
+    }
+
+    function renderNotes() {
+      return `<h1 class="font-serif text-3xl font-bold theme-accent-text mb-5">${UI[state.lang].nav.notes}</h1>
+      <div class="theme-card rounded-2xl p-5 mb-5">
+        <textarea id="noteInput" rows="3" class="w-full rounded-xl p-3 theme-soft border theme-border text-sm focus:outline-none" placeholder="Write a personal reflection or note..."></textarea>
+        <div class="mt-2 text-end"><button id="addNoteBtn" class="px-5 py-2 rounded-full theme-accent-bg text-xs font-bold">Save Note</button></div>
+      </div>
+      <div class="space-y-3">${state.notes.length ? state.notes.map(n => `
+        <div class="theme-card rounded-2xl p-4 flex justify-between gap-3 items-start">
+          <div><p class="text-sm whitespace-pre-wrap">${n.text}</p><div class="text-[11px] theme-muted mt-1">${n.date}</div></div>
+          <button data-del-note="${n.id}" class="px-2.5 py-1 rounded-full bg-red-50 text-red-700 text-xs font-bold">×</button>
+        </div>`).join('') : `<div class="text-center text-sm theme-muted py-6">No notes yet.</div>`}</div>`;
+    }
+
+    function renderWallpapers() {
+      const patterns = [
+        { name: 'Emerald Star', bg: '#063f2e', fg: '#d4af37' },
+        { name: 'Royal Gold', bg: '#6b4e16', fg: '#f3e0a2' },
+        { name: 'Midnight Silver', bg: '#1e293b', fg: '#cbd5e1' },
+        { name: 'Deep Sapphire', bg: '#1e3a8a', fg: '#e8d08d' },
+        { name: 'Rose Quartz', bg: '#831843', fg: '#f9a8d4' },
+        { name: 'Royal Purple', bg: '#4c1d95', fg: '#d8b4fe' },
+        { name: 'Obsidian Gold', bg: '#0b0f0e', fg: '#d4af37' },
+        { name: 'Pearl Minimal', bg: '#f1f5f9', fg: '#334155' }
+      ];
+      return `<h1 class="font-serif text-3xl font-bold theme-accent-text mb-5">${UI[state.lang].nav.wallpapers}</h1>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">${patterns.map(p => `
+        <div class="theme-card rounded-2xl overflow-hidden">
+          <div class="h-44 flex items-center justify-center" style="background:${p.bg}; color:${p.fg};">
+            <svg class="w-24 h-24 opacity-80" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2">
+              <polygon points="50,5 63,37 95,50 63,63 50,95 37,63 5,50 37,37"/><circle cx="50" cy="50" r="18"/>
+            </svg>
+          </div>
+          <div class="p-3 flex items-center justify-between"><span class="font-bold text-xs">${p.name}</span><button data-dl-wp="${p.bg}|${p.fg}|${p.name}" class="px-3 py-1 rounded-full theme-soft text-[11px] font-bold theme-accent-text">Download PNG</button></div>
+        </div>`).join('')}</div>`;
+    }
+
+    function renderProfile() {
+      return `<div class="max-w-3xl mx-auto space-y-5">
+        <div class="theme-card rounded-3xl p-6">
+          <h1 class="font-serif text-2xl font-bold theme-accent-text mb-4">${UI[state.lang].nav.profile}</h1>
+          <div class="flex flex-col sm:flex-row gap-4 items-center mb-5">
+            <div class="w-20 h-20 rounded-full theme-soft border-2 border-[var(--accent-gold)] flex items-center justify-center text-4xl">${state.profile.avatar}</div>
+            <div class="flex-1 w-full">
+              <label class="text-xs font-bold theme-muted">Username</label>
+              <input id="profileNameInput" type="text" value="${state.profile.name}" class="w-full mt-1 px-3 py-2 rounded-xl theme-soft border theme-border text-sm" />
+            </div>
+          </div>
+          <div class="text-xs font-bold theme-muted mb-2">Choose Avatar</div>
+          <div class="flex flex-wrap gap-2 mb-4">
+            ${AVATARS.map(a => `<button data-pick-avatar="${a}" class="w-10 h-10 rounded-full text-xl border ${state.profile.avatar===a?'border-[var(--accent-gold)] theme-soft scale-110':'theme-border'}">${a}</button>`).join('')}
+          </div>
+          <button id="saveProfileBtn" class="px-6 py-2 rounded-full theme-accent-bg text-xs font-bold">Save Profile</button>
+        </div>
+        <div class="grid grid-cols-3 gap-3 text-center">
+          <div class="theme-card rounded-2xl p-4"><div class="text-2xl font-bold theme-accent-text">${state.completedLessons.length}</div><div class="text-xs theme-muted">Lessons</div></div>
+          <div class="theme-card rounded-2xl p-4"><div class="text-2xl font-bold theme-accent-text">${state.quizBestScore}</div><div class="text-xs theme-muted">Best Quiz</div></div>
+          <div class="theme-card rounded-2xl p-4"><div class="text-2xl font-bold theme-gold-text">${state.bookmarks.length}</div><div class="text-xs theme-muted">Favorites</div></div>
+        </div>
+      </div>`;
+    }
+
+    function renderSettings() {
+      const voices = ('speechSynthesis' in window) ? (window.speechSynthesis.getVoices() || []) : [];
+      return `<div class="max-w-3xl mx-auto space-y-5">
+        <div class="theme-card rounded-3xl p-6">
+          <h1 class="font-serif text-2xl font-bold theme-accent-text mb-4">🎨 Color Themes</h1>
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+            ${THEMES.map(th => `<button data-theme-pick="${th.id}" class="p-3 rounded-2xl border text-start transition ${state.theme===th.id?'border-[var(--accent-gold)] ring-2 ring-[var(--accent-gold)]/40':'theme-border'}">
+              <div class="w-full h-8 rounded-lg mb-2" style="background:${th.swatch}"></div>
+              <div class="text-xs font-bold">${th.name[state.lang]}</div>
+            </button>`).join('')}
+          </div>
+        </div>
+        <div class="theme-card rounded-3xl p-6">
+          <h2 class="font-serif text-xl font-bold theme-accent-text mb-3">🔊 Audio & Voice Settings</h2>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm">
+            <label>Preferred Voice Gender
+              <select id="voiceGenderSel" class="w-full mt-1 p-2 rounded-xl theme-soft border theme-border">
+                <option value="female" ${state.audio.voiceGender==='female'?'selected':''}>Female</option>
+                <option value="male" ${state.audio.voiceGender==='male'?'selected':''}>Male</option>
+              </select>
+            </label>
+            <label>System Voice (Optional Override)
+              <select id="voiceNameSel" class="w-full mt-1 p-2 rounded-xl theme-soft border theme-border">
+                <option value="">Auto-select best voice</option>
+                ${voices.map(v => `<option value="${v.name}" ${state.audio.voiceName===v.name?'selected':''}>${v.name} (${v.lang})</option>`).join('')}
+              </select>
+            </label>
+          </div>
+          <p class="text-xs theme-muted mt-3">Note: Audio uses your device's real speech synthesis voices. For natural Kurdish (Sorani) speech, ensure a Kurdish TTS voice pack is installed in your OS/browser.</p>
+        </div>
+        <div class="theme-card rounded-3xl p-6 flex items-center justify-between gap-4">
+          <div>
+            <div class="font-serif font-bold theme-accent-text">Daily Hadith Reminder</div>
+            <div class="text-xs theme-muted">Enable gentle in-app & browser reminders when supported.</div>
+          </div>
+          <button id="toggleNotifBtn" class="px-4 py-2 rounded-full text-xs font-bold ${state.notificationsEnabled?'theme-accent-bg':'theme-soft theme-accent-text'}">${state.notificationsEnabled?'Enabled':'Enable'}</button>
+        </div>
+      </div>`;
+    }
+
+    // =========================================================================
+    // EVENT BINDINGS
+    // =========================================================================
+    function bindDynamicEvents() {
+      document.querySelectorAll('[data-goto]').forEach(b => b.addEventListener('click', () => { currentView = b.dataset.goto; renderNav(); renderView(); window.scrollTo({ top:0, behavior:'smooth' }); }));
+      document.querySelectorAll('[data-bm-id]').forEach(b => b.addEventListener('click', () => toggleBookmark({ id: b.dataset.bmId, type: b.dataset.bmType, title: b.dataset.bmTitle })));
+      document.querySelectorAll('[data-done-lesson]').forEach(b => b.addEventListener('click', () => {
+        const id = b.dataset.doneLesson; const i = state.completedLessons.indexOf(id);
+        if (i>=0) state.completedLessons.splice(i,1); else state.completedLessons.push(id);
+        saveState(); renderView();
+      }));
+      document.querySelectorAll('[data-done-story]').forEach(b => b.addEventListener('click', () => {
+        const id = b.dataset.doneStory; const i = state.completedStories.indexOf(id);
+        if (i>=0) state.completedStories.splice(i,1); else state.completedStories.push(id);
+        saveState(); renderView();
+      }));
+      document.querySelectorAll('[data-speak-text]').forEach(b => b.addEventListener('click', () => startAudio(b.dataset.speakTitle, b.dataset.speakText)));
+      document.querySelectorAll('[data-hcat]').forEach(b => b.addEventListener('click', () => { hadithFilter = b.dataset.hcat; renderView(); }));
+      document.querySelectorAll('[data-qdiff]').forEach(b => b.addEventListener('click', () => { quizFilter = b.dataset.qdiff; renderView(); }));
+
+      const sq = document.getElementById('startQuizBtn');
+      if (sq) sq.addEventListener('click', () => {
+        const pool = quizFilter === 'all' ? QUIZZES : QUIZZES.filter(x => x.diff === quizFilter);
+        quizSession = { active: true, list: pool, index: 0, score: 0, answered: false, selected: null };
+        renderView();
+      });
+      const rq = document.getElementById('resetQuizBtn');
+      if (rq) rq.addEventListener('click', () => { quizSession.active = false; renderView(); });
+      document.querySelectorAll('[data-opt]').forEach(b => b.addEventListener('click', () => {
+        if (quizSession.answered) return;
+        const sel = Number(b.dataset.opt);
+        quizSession.selected = sel; quizSession.answered = true;
+        if (sel === quizSession.list[quizSession.index].ans) quizSession.score++;
+        renderView();
+      }));
+      const nq = document.getElementById('nextQuizBtn');
+      if (nq) nq.addEventListener('click', () => {
+        quizSession.index++; quizSession.answered = false; quizSession.selected = null;
+        if (quizSession.index >= quizSession.list.length) {
+          state.quizHistory.push({ diff: quizFilter, score: quizSession.score, total: quizSession.list.length, date: new Date().toLocaleDateString() });
+          if (quizSession.score > state.quizBestScore) state.quizBestScore = quizSession.score;
+          saveState();
+        }
+        renderView();
+      });
+
+      const addNote = document.getElementById('addNoteBtn');
+      if (addNote) addNote.addEventListener('click', () => {
+        const val = document.getElementById('noteInput').value.trim();
+        if (!val) return;
+        state.notes.unshift({ id: Date.now().toString(), text: val, date: new Date().toLocaleDateString() });
+        saveState(); renderView(); showToast('Note saved.');
+      });
+      document.querySelectorAll('[data-del-note]').forEach(b => b.addEventListener('click', () => {
+        state.notes = state.notes.filter(n => n.id !== b.dataset.delNote); saveState(); renderView();
+      }));
+
+      document.querySelectorAll('[data-dl-wp]').forEach(b => b.addEventListener('click', () => {
+        const [bg, fg, name] = b.dataset.dlWp.split('|');
+        const c = document.createElement('canvas'); c.width = 1080; c.height = 1920;
+        const ctx = c.getContext('2d'); ctx.fillStyle = bg; ctx.fillRect(0,0,1080,1920);
+        ctx.strokeStyle = fg; ctx.lineWidth = 8; ctx.translate(540,960);
+        for (let i=0;i<8;i++){ ctx.rotate(Math.PI/4); ctx.strokeRect(-220,-220,440,440); }
+        ctx.beginPath(); ctx.arc(0,0,140,0,Math.PI*2); ctx.stroke();
+        const a = document.createElement('a'); a.download = name.replace(/\s+/g,'_')+'.png'; a.href = c.toDataURL('image/png'); a.click();
+        showToast('Wallpaper downloaded!');
+      }));
+
+      document.querySelectorAll('[data-pick-avatar]').forEach(b => b.addEventListener('click', () => {
+        state.profile.avatar = b.dataset.pickAvatar; saveState(); applyThemeAndLang(); renderView();
+      }));
+      const sp = document.getElementById('saveProfileBtn');
+      if (sp) sp.addEventListener('click', () => {
+        state.profile.name = document.getElementById('profileNameInput').value.trim() || 'Traveler';
+        saveState(); applyThemeAndLang(); showToast('Profile updated!');
+      });
+
+      document.querySelectorAll('[data-theme-pick]').forEach(b => b.addEventListener('click', () => {
+        state.theme = b.dataset.themePick; saveState(); applyThemeAndLang(); renderView();
+      }));
+      const vg = document.getElementById('voiceGenderSel');
+      if (vg) vg.addEventListener('change', e => { state.audio.voiceGender = e.target.value; saveState(); });
+      const vn = document.getElementById('voiceNameSel');
+      if (vn) vn.addEventListener('change', e => { state.audio.voiceName = e.target.value; saveState(); });
+      const tn = document.getElementById('toggleNotifBtn');
+      if (tn) tn.addEventListener('click', () => {
+        state.notificationsEnabled = !state.notificationsEnabled; saveState();
+        if (state.notificationsEnabled && 'Notification' in window && Notification.permission === 'default') Notification.requestPermission().catch(()=>{});
+        renderView(); showToast(state.notificationsEnabled ? 'Daily reminders enabled.' : 'Reminders turned off.');
+      });
+    }
+
+    // Search
+    function runSearch(q) {
+      q = q.trim().toLowerCase();
+      const box = document.getElementById('searchResults');
+      if (!q) { box.innerHTML = `<div class="text-center text-sm theme-muted py-6">${t('searchPlaceholder')}</div>`; return; }
+      const all = [
+        ...LIFE_CHAPTERS.map(x => ({ view:'life', cat:'Life', title:x.title[state.lang], text:x.body[state.lang] })),
+        ...HADITHS.map(x => ({ view:'hadith', cat:'Hadith', title:x.source, text:x[state.lang] })),
+        ...STORIES.map(x => ({ view:'stories', cat:'Stories', title:x.title[state.lang], text:x.body[state.lang] })),
+        ...COMPANIONS.map(x => ({ view:'companions', cat:'Companions', title:x.name[state.lang], text:x.contrib[state.lang] })),
+        ...EVENTS.map(x => ({ view:'events', cat:'Events', title:x.title[state.lang], text:x.desc[state.lang] }))
+      ].filter(i => i.title.toLowerCase().includes(q) || i.text.toLowerCase().includes(q));
+      if (!all.length) { box.innerHTML = `<div class="text-center text-sm theme-muted py-6">${t('noResults')}</div>`; return; }
+      box.innerHTML = all.map(m => `<button data-sv="${m.view}" class="w-full text-start p-3 rounded-xl theme-soft border theme-border">
+        <div class="flex justify-between"><strong class="font-serif theme-accent-text">${m.title}</strong><span class="text-[10px] font-bold theme-gold-text">${m.cat}</span></div>
+        <p class="text-xs theme-muted mt-1 line-clamp-2">${m.text}</p></button>`).join('');
+      box.querySelectorAll('[data-sv]').forEach(b => b.addEventListener('click', () => { currentView=b.dataset.sv; document.getElementById('searchModal').classList.add('hidden'); renderNav(); renderView(); }));
+    }
+
+    // Global Listeners
+    document.getElementById('brandBtn').addEventListener('click', () => { currentView='home'; renderNav(); renderView(); });
+    document.getElementById('profileHeaderBtn').addEventListener('click', () => { currentView='profile'; renderNav(); renderView(); });
+    document.getElementById('mobileMenuBtn').addEventListener('click', () => document.getElementById('mobileNavDrawer').classList.toggle('hidden'));
+    document.getElementById('dayNightBtn').addEventListener('click', () => { state.theme = state.theme==='black'?'emerald':'black'; saveState(); applyThemeAndLang(); renderView(); });
+    document.querySelectorAll('.lang-btn').forEach(b => b.addEventListener('click', () => { state.lang=b.dataset.lang; saveState(); applyThemeAndLang(); renderView(); }));
+    document.getElementById('openSearchBtn').addEventListener('click', () => { document.getElementById('searchModal').classList.remove('hidden'); document.getElementById('searchInput').focus(); runSearch(document.getElementById('searchInput').value); });
+    document.getElementById('closeSearchBtn').addEventListener('click', () => document.getElementById('searchModal').classList.add('hidden'));
+    document.getElementById('searchInput').addEventListener('input', e => runSearch(e.target.value));
+    document.getElementById('openBookmarksBtn').addEventListener('click', () => {
+      const list = document.getElementById('bookmarksList');
+      list.innerHTML = state.bookmarks.length ? state.bookmarks.map(b => `<div class="flex justify-between p-3 rounded-xl theme-soft border theme-border"><button data-bmv="${b.type}" class="font-bold text-sm theme-accent-text">${b.title}</button><button data-bmr="${b.id}" class="text-red-600 font-bold px-2">×</button></div>`).join('') : `<div class="text-center text-sm theme-muted py-6">${t('noBookmarks')}</div>`;
+      list.querySelectorAll('[data-bmv]').forEach(b => b.addEventListener('click', () => { currentView=b.dataset.bmv; document.getElementById('bookmarksModal').classList.add('hidden'); renderNav(); renderView(); }));
+      list.querySelectorAll('[data-bmr]').forEach(b => b.addEventListener('click', () => { state.bookmarks=state.bookmarks.filter(x=>x.id!==b.dataset.bmr); saveState(); applyThemeAndLang(); document.getElementById('openBookmarksBtn').click(); renderView(); }));
+      document.getElementById('bookmarksModal').classList.remove('hidden');
+    });
+    document.getElementById('closeBookmarksBtn').addEventListener('click', () => document.getElementById('bookmarksModal').classList.add('hidden'));
+
+    // Audio Controls
+    document.getElementById('audioStopBtn').addEventListener('click', () => { audioCtx.active=false; if('speechSynthesis' in window) window.speechSynthesis.cancel(); document.getElementById('audioBar').classList.add('hidden'); });
+    document.getElementById('audioPauseBtn').addEventListener('click', () => {
+      if(!('speechSynthesis' in window)) return;
+      if(audioCtx.paused){ window.speechSynthesis.resume(); audioCtx.paused=false; document.getElementById('audioPauseBtn').textContent='Pause'; }
+      else { window.speechSynthesis.pause(); audioCtx.paused=true; document.getElementById('audioPauseBtn').textContent='Resume'; }
+    });
+    document.getElementById('audioReplaySentenceBtn').addEventListener('click', () => { if(audioCtx.active) speakSentenceAt(audioCtx.idx); });
+    document.getElementById('audioReplayAllBtn').addEventListener('click', () => { if(audioCtx.active) speakSentenceAt(0); });
+    document.getElementById('audioSpeedSelect').addEventListener('change', e => { state.audio.speed=Number(e.target.value); saveState(); if(audioCtx.active) speakSentenceAt(audioCtx.idx); });
+    document.getElementById('audioVolumeRange').addEventListener('input', e => { state.audio.volume=Number(e.target.value); saveState(); });
+
+    applyThemeAndLang();
+    renderView();
+  </script>
+</body>
+</html>
